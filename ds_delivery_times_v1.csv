@@ -1,0 +1,2001 @@
+delivery_id,order_time,zone,distance_km,weather,traffic_level,items,vehicle,delivery_minutes
+D00001,1/5/2026 8:21,Riverside,6,Clear,3,3,Motorbike,42
+D00002,1/5/2026 9:11,Old City,3.2,Clear,4,1,Scooter,30
+D00003,1/5/2026 12:58,Airport Road,4.6,Rain,3,1,Motorbike,29
+D00004,1/5/2026 13:01,Airport Road,2,Clear,3,3,Motorbike,22
+D00005,1/5/2026 13:14,Tech Park,3.8,Rain,4,1,Scooter,29
+D00006,1/5/2026 14:59,Old City,1.2,Clear,4,5,Motorbike,30
+D00007,1/5/2026 19:09,University,1.8,Clear,3,4,Scooter,31
+D00008,1/5/2026 19:10,Old City,2,Clear,4,2,Motorbike,36
+D00009,1/5/2026 20:05,Riverside,4.9,Clear,2,3,Motorbike,23
+D00010,1/5/2026 21:28,Tech Park,3.3,Cloudy,2,2,Motorbike,23
+D00011,1/5/2026 21:52,University,4.2,Clear,4,2,Motorbike,28
+D00012,1/5/2026 21:59,Tech Park,5.1,Cloudy,3,2,Scooter,26
+D00013,1/5/2026 22:41,Airport Road,5,Clear,2,1,Scooter,26
+D00014,1/6/2026 8:19,Riverside,6.7,Cloudy,3,1,Motorbike,32
+D00015,1/6/2026 11:12,Old City,2.2,Clear,3,2,Scooter,24
+D00016,1/6/2026 12:10,Riverside,2.4,Clear,3,4,Scooter,36
+D00017,1/6/2026 13:52,Old City,5.2,Clear,4,2,Scooter,46
+D00018,1/6/2026 14:30,University,4.5,Clear,1,4,Scooter,26
+D00019,1/6/2026 18:55,Riverside,3,Clear,4,2,Bicycle,28
+D00020,1/6/2026 19:31,Tech Park,2.7,Clear,4,2,Motorbike,28
+D00021,1/6/2026 19:57,Old City,1.8,Clear,5,1,Bicycle,34
+D00022,1/6/2026 20:52,Old City,1.7,Clear,4,7,Scooter,21
+D00023,1/6/2026 21:15,Old City,1.8,Clear,2,1,Scooter,22
+D00024,1/7/2026 11:11,Tech Park,1.9,Clear,2,4,Motorbike,25
+D00025,1/7/2026 11:40,Old City,4.6,Rain,3,1,Scooter,33
+D00026,1/7/2026 11:57,Tech Park,4.2,Rain,2,4,Scooter,27
+D00027,1/7/2026 13:22,Old City,6,Clear,3,2,Scooter,43
+D00028,1/7/2026 13:28,Tech Park,7.4,Clear,2,2,Motorbike,48
+D00029,1/7/2026 13:52,Airport Road,1.9,Cloudy,2,4,Motorbike,28
+D00030,1/7/2026 14:58,Riverside,4.6,Clear,2,1,Motorbike,37
+D00031,1/7/2026 16:44,Airport Road,2,Heavy rain,2,4,Bicycle,41
+D00032,1/7/2026 17:04,Tech Park,3.7,Clear,3,2,Scooter,25
+D00033,1/7/2026 18:00,Riverside,2,Rain,4,1,Bicycle,31
+D00034,1/7/2026 20:17,Airport Road,2.5,Rain,3,1,Bicycle,29
+D00035,1/7/2026 20:46,University,6.3,Cloudy,3,6,Scooter,50
+D00036,1/8/2026 9:36,Airport Road,4.3,Clear,3,6,Scooter,30
+D00037,1/8/2026 12:51,Old City,6.4,Rain,3,6,Motorbike,52
+D00038,1/8/2026 14:22,Old City,4,Clear,4,1,Motorbike,20
+D00039,1/8/2026 14:39,Airport Road,2.6,Cloudy,1,2,Scooter,18
+D00040,1/8/2026 18:06,Airport Road,6.3,Rain,4,1,Scooter,43
+D00041,1/8/2026 18:32,Tech Park,4.2,Clear,2,2,Motorbike,27
+D00042,1/8/2026 18:54,Riverside,1.3,Clear,3,1,Motorbike,19
+D00043,1/8/2026 19:09,Airport Road,2.6,Cloudy,3,2,Scooter,23
+D00044,1/8/2026 19:10,Tech Park,2.4,Clear,5,2,Bicycle,27
+D00045,1/8/2026 19:28,Tech Park,1,Cloudy,,1,Scooter,17
+D00046,1/8/2026 19:36,Airport Road,4.8,Clear,5,2,Motorbike,42
+D00047,1/8/2026 20:17,Tech Park,4.9,Rain,4,3,Motorbike,39
+D00048,1/8/2026 20:33,Airport Road,14,Clear,4,5,Motorbike,63
+D00049,1/8/2026 21:00,Tech Park,3.6,Rain,2,3,Scooter,33
+D00050,1/8/2026 21:33,Riverside,2.8,Clear,2,2,Scooter,36
+D00051,1/8/2026 21:58,Riverside,2.2,Clear,4,1,Bicycle,24
+D00052,1/8/2026 22:15,Tech Park,1.6,Clear,3,1,Scooter,18
+D00053,1/8/2026 23:37,Tech Park,2.4,Clear,2,3,Motorbike,29
+D00054,1/9/2026 10:02,Tech Park,0.5,Clear,3,2,Scooter,18
+D00055,1/9/2026 13:07,Old City,4.7,Clear,4,4,Scooter,46
+D00056,1/9/2026 13:10,Airport Road,7.9,Rain,3,2,Motorbike,32
+D00057,1/9/2026 13:12,Riverside,6.6,Clear,2,2,Scooter,23
+D00058,1/9/2026 13:32,University,3.8,Clear,2,2,Scooter,21
+D00059,1/9/2026 14:30,Old City,1.6,Cloudy,3,2,Scooter,14
+D00060,1/9/2026 15:53,Airport Road,3.4,Rain,3,1,Scooter,31
+D00061,1/9/2026 17:12,Old City,3.6,Rain,4,2,Motorbike,31
+D00062,1/9/2026 19:22,University,3.6,Clear,5,2,Scooter,34
+D00063,1/9/2026 20:04,Riverside,2.5,Rain,,4,Motorbike,24
+D00064,1/9/2026 20:31,Old City,4.3,Cloudy,3,1,Scooter,40
+D00065,1/9/2026 22:47,Tech Park,0.9,Clear,1,1,Scooter,10
+D00066,1/9/2026 23:51,Tech Park,8.6,Rain,2,3,Scooter,39
+D00067,1/10/2026 8:00,Old City,3.7,Cloudy,2,4,Scooter,36
+D00068,1/10/2026 13:56,Tech Park,6.8,Rain,3,1,Scooter,39
+D00069,1/10/2026 14:14,Old City,3.2,Clear,3,1,Scooter,29
+D00070,1/10/2026 14:33,Riverside,2.5,Clear,3,2,Motorbike,23
+D00071,1/10/2026 17:55,University,2.6,Rain,3,2,Bicycle,23
+D00072,1/10/2026 20:08,University,6.6,Rain,3,2,Motorbike,67
+D00073,1/10/2026 21:37,Airport Road,2.2,Clear,2,2,Bicycle,29
+D00074,1/11/2026 12:01,Old City,1.9,Cloudy,3,1,Motorbike,36
+D00075,1/11/2026 12:38,Old City,6.1,Clear,4,4,Motorbike,37
+D00076,1/11/2026 12:48,Riverside,4.9,Heavy rain,,3,Motorbike,44
+D00077,1/11/2026 12:53,Riverside,2.2,Clear,3,6,Bicycle,28
+D00078,1/11/2026 13:05,Airport Road,1.1,Clear,3,2,Scooter,19
+D00079,1/11/2026 13:39,Airport Road,2.1,Clear,4,1,Scooter,24
+D00080,1/11/2026 17:38,Airport Road,4.5,Clear,4,1,Motorbike,27
+D00081,1/11/2026 19:40,Old City,5.4,Clear,4,7,Scooter,64
+D00082,1/11/2026 22:13,Riverside,2,Cloudy,3,4,Motorbike,34
+D00083,1/12/2026 8:58,Airport Road,7.3,Clear,2,4,Motorbike,42
+D00084,1/12/2026 13:06,Airport Road,2.8,Rain,3,5,Scooter,36
+D00085,1/12/2026 13:23,Old City,3.7,Cloudy,3,1,Motorbike,37
+D00086,1/12/2026 13:46,Airport Road,1.3,,3,1,Scooter,24
+D00087,1/12/2026 13:53,Airport Road,2.7,Clear,2,2,Scooter,20
+D00088,1/12/2026 14:09,Riverside,4.8,Clear,2,2,Motorbike,29
+D00089,1/12/2026 15:00,Riverside,3.9,Clear,2,4,Motorbike,36
+D00090,1/12/2026 15:16,Riverside,5,Clear,1,1,Motorbike,35
+D00091,1/12/2026 15:48,Old City,3.1,Clear,2,4,Motorbike,22
+D00092,1/12/2026 18:46,University,5.3,Clear,3,4,Scooter,30
+D00093,1/12/2026 18:47,Riverside,1.7,Cloudy,3,4,Scooter,28
+D00094,1/12/2026 18:56,Riverside,2.1,Cloudy,3,1,Scooter,27
+D00095,1/12/2026 19:46,Tech Park,2.3,Clear,5,1,Bicycle,30
+D00096,1/12/2026 19:47,Riverside,2.7,Clear,3,1,Bicycle,30
+D00097,1/12/2026 20:08,Old City,3.1,Cloudy,4,2,Bicycle,39
+D00098,1/12/2026 20:39,Old City,2.1,Cloudy,4,2,Scooter,30
+D00099,1/12/2026 20:51,Old City,2.8,Heavy rain,3,2,Motorbike,49
+D00100,1/12/2026 21:08,Riverside,8.2,Clear,4,6,Scooter,59
+D00101,1/12/2026 21:18,Airport Road,2.2,Clear,2,1,Motorbike,17
+D00102,1/12/2026 21:21,Riverside,2.2,Cloudy,2,1,Bicycle,24
+D00103,1/12/2026 21:46,Tech Park,2.7,Heavy rain,2,2,Scooter,25
+D00104,1/12/2026 23:42,University,2.9,Clear,1,6,Scooter,32
+D00105,1/13/2026 10:04,Riverside,1.4,Clear,4,2,Motorbike,16
+D00106,1/13/2026 11:17,Airport Road,2.4,Clear,1,1,Motorbike,16
+D00107,1/13/2026 11:17,University,1.4,Clear,3,3,Bicycle,24
+D00108,1/13/2026 11:20,Riverside,1.9,Rain,4,3,Scooter,22
+D00109,1/13/2026 12:48,Airport Road,3.1,Rain,1,7,Scooter,22
+D00110,1/13/2026 13:15,Old City,2.5,Cloudy,4,2,Scooter,19
+D00111,1/13/2026 13:23,Old City,2.4,Clear,3,1,Motorbike,29
+D00112,1/13/2026 13:43,Riverside,2.6,Cloudy,3,3,Bicycle,19
+D00113,1/13/2026 13:49,Airport Road,4.5,Clear,3,1,Motorbike,24
+D00114,1/13/2026 14:49,Old City,1.5,Rain,4,1,Motorbike,25
+D00115,1/13/2026 17:04,Riverside,3,Rain,3,3,Scooter,27
+D00116,1/13/2026 18:25,Riverside,2.3,Clear,4,2,Bicycle,33
+D00117,1/13/2026 21:07,University,6.6,,3,1,Motorbike,34
+D00118,1/13/2026 21:54,University,5.1,,3,7,Scooter,39
+D00119,1/13/2026 21:55,Airport Road,3.8,Clear,2,2,Motorbike,28
+D00120,1/13/2026 22:49,Old City,3.4,Rain,2,1,Scooter,29
+D00121,1/14/2026 9:04,Airport Road,3.2,Clear,3,8,Bicycle,36
+D00122,1/14/2026 9:57,Airport Road,5.8,Clear,4,3,Scooter,40
+D00123,1/14/2026 10:15,University,2,Clear,4,2,Motorbike,20
+D00124,1/14/2026 13:19,Old City,3.8,Clear,4,2,Scooter,36
+D00125,1/14/2026 13:24,Airport Road,2.4,Cloudy,4,3,Bicycle,21
+D00126,1/14/2026 13:54,Riverside,2.1,Rain,3,1,Scooter,13
+D00127,1/14/2026 17:14,Old City,7.2,Rain,3,2,Motorbike,48
+D00128,1/14/2026 20:16,Airport Road,5.2,Cloudy,,2,Scooter,27
+D00129,1/14/2026 20:22,University,6.1,Clear,2,2,Scooter,35
+D00130,1/14/2026 21:00,Old City,3.2,Cloudy,3,2,Scooter,36
+D00131,1/14/2026 21:31,Old City,3.1,Clear,2,2,Motorbike,37
+D00132,1/14/2026 21:44,Tech Park,2,Clear,3,1,Scooter,28
+D00133,1/14/2026 21:47,Tech Park,5.9,Cloudy,2,1,Motorbike,37
+D00134,1/14/2026 22:57,Airport Road,2.8,Clear,2,1,Motorbike,19
+D00135,1/15/2026 11:41,Riverside,2,Rain,2,1,Scooter,25
+D00136,1/15/2026 12:31,Airport Road,1.9,Cloudy,,5,Scooter,16
+D00137,1/15/2026 13:23,University,3.5,Cloudy,2,2,Scooter,22
+D00138,1/15/2026 13:35,Old City,2.6,Heavy rain,4,3,Scooter,61
+D00139,1/15/2026 15:38,Tech Park,1.2,Clear,2,2,Scooter,22
+D00140,1/15/2026 17:43,Riverside,7.1,Clear,5,2,Scooter,46
+D00141,1/15/2026 17:58,Airport Road,7.8,Clear,3,8,Motorbike,44
+D00142,1/15/2026 18:29,Airport Road,2.2,Clear,3,6,Scooter,27
+D00143,1/15/2026 19:17,University,3.3,Rain,4,6,Bicycle,36
+D00144,1/15/2026 20:19,Airport Road,2.6,Rain,3,1,Bicycle,25
+D00145,1/15/2026 20:25,Airport Road,4,Rain,2,1,Scooter,29
+D00146,1/15/2026 20:41,Riverside,2.9,Cloudy,4,2,Motorbike,17
+D00147,1/15/2026 20:46,Airport Road,5,Rain,1,2,Motorbike,28
+D00148,1/15/2026 20:49,Riverside,3.2,Clear,2,3,Scooter,37
+D00149,1/15/2026 20:57,Tech Park,1.4,Rain,1,1,Motorbike,23
+D00150,1/15/2026 21:46,Riverside,8.9,Clear,4,2,Scooter,51
+D00151,1/15/2026 22:23,Riverside,4.9,Clear,2,3,Motorbike,36
+D00152,1/16/2026 12:14,Tech Park,1.5,Clear,2,8,Scooter,24
+D00153,1/16/2026 12:26,University,14,Clear,3,1,Scooter,53
+D00154,1/16/2026 15:52,Old City,3.3,,4,3,Scooter,22
+D00155,1/16/2026 16:33,Riverside,3.2,Cloudy,3,1,Motorbike,19
+D00156,1/16/2026 18:58,Tech Park,1.8,Clear,5,1,Motorbike,28
+D00157,1/16/2026 19:55,Old City,4,Cloudy,4,4,Scooter,33
+D00158,1/16/2026 20:57,Riverside,3.8,Clear,2,3,Scooter,31
+D00159,1/16/2026 21:18,Airport Road,5.2,Cloudy,3,3,Scooter,38
+D00160,1/16/2026 21:54,University,4.3,Clear,2,2,Scooter,21
+D00161,1/16/2026 22:52,Riverside,1.6,Heavy rain,3,3,Scooter,33
+D00162,1/17/2026 12:10,University,4.7,,1,1,Scooter,29
+D00163,1/17/2026 12:32,Tech Park,1.9,Clear,3,3,Bicycle,28
+D00164,1/17/2026 14:00,Airport Road,2.2,Cloudy,3,1,Bicycle,25
+D00165,1/17/2026 14:28,Airport Road,2.6,Cloudy,1,3,Motorbike,26
+D00166,1/17/2026 15:53,Tech Park,2.7,Clear,3,2,Scooter,25
+D00167,1/17/2026 18:02,Airport Road,1.4,Clear,3,1,Scooter,21
+D00168,1/17/2026 19:36,Riverside,0.7,Clear,4,1,Motorbike,34
+D00169,1/17/2026 21:18,Riverside,4.4,Heavy rain,4,1,Motorbike,38
+D00170,1/17/2026 21:53,Airport Road,1.4,Cloudy,2,1,Scooter,13
+D00171,1/18/2026 10:02,Riverside,7.4,Cloudy,2,3,Scooter,41
+D00172,1/18/2026 11:45,Riverside,4.8,,1,4,Motorbike,28
+D00173,1/18/2026 12:12,Airport Road,1.9,Cloudy,4,6,Motorbike,27
+D00174,1/18/2026 12:12,University,8.3,Clear,3,1,Scooter,39
+D00175,1/18/2026 14:29,Airport Road,1,Clear,3,7,Bicycle,34
+D00176,1/18/2026 16:24,Riverside,2.1,Clear,1,2,Scooter,17
+D00177,1/18/2026 18:23,Old City,4.3,,4,6,Motorbike,52
+D00178,1/18/2026 18:24,Tech Park,8.3,Clear,3,1,Motorbike,41
+D00179,1/18/2026 18:34,Riverside,5.3,Heavy rain,3,7,Motorbike,45
+D00180,1/18/2026 19:38,Riverside,6.2,Clear,4,2,Motorbike,41
+D00181,1/18/2026 20:34,Tech Park,3,Clear,3,1,Motorbike,37
+D00182,1/18/2026 20:50,University,1.7,Clear,2,4,Bicycle,27
+D00183,1/19/2026 9:24,Riverside,2.1,Clear,3,2,Motorbike,23
+D00184,1/19/2026 10:02,Old City,3.1,Heavy rain,4,1,Motorbike,29
+D00185,1/19/2026 11:44,Old City,3.1,Cloudy,1,1,Bicycle,30
+D00186,1/19/2026 11:57,Old City,1.1,Clear,2,2,Motorbike,24
+D00187,1/19/2026 12:20,Riverside,6.4,Clear,3,4,Scooter,40
+D00188,1/19/2026 13:10,Old City,2.7,Clear,,1,Scooter,30
+D00189,1/19/2026 13:45,Old City,2.5,Clear,3,3,Scooter,18
+D00190,1/19/2026 13:54,University,2.3,Clear,2,4,Motorbike,27
+D00191,1/19/2026 14:02,Old City,1.6,Cloudy,2,1,Scooter,20
+D00192,1/19/2026 17:41,Old City,0.9,Clear,4,2,Scooter,18
+D00193,1/19/2026 17:52,University,3.2,Clear,3,3,Motorbike,29
+D00194,1/19/2026 18:26,Airport Road,4.8,Clear,3,2,Motorbike,34
+D00195,1/19/2026 19:02,Tech Park,11.3,Heavy rain,5,5,Motorbike,84
+D00196,1/19/2026 19:53,Riverside,9.8,Heavy rain,5,1,Scooter,66
+D00197,1/19/2026 21:10,Old City,1.9,Cloudy,3,5,Scooter,21
+D00198,1/20/2026 9:01,Airport Road,2.9,Cloudy,5,6,Bicycle,39
+D00199,1/20/2026 11:34,Old City,7.8,Clear,2,1,Scooter,31
+D00200,1/20/2026 11:57,Riverside,3.4,Cloudy,2,4,Scooter,27
+D00201,1/20/2026 13:36,University,2,Rain,4,1,Scooter,17
+D00202,1/20/2026 15:03,Airport Road,2.8,Cloudy,1,3,Bicycle,16
+D00203,1/20/2026 18:35,Old City,3.3,Clear,5,1,Scooter,39
+D00204,1/20/2026 18:38,Tech Park,2.6,Clear,2,3,Bicycle,17
+D00205,1/20/2026 20:47,Riverside,3.2,Clear,4,5,Motorbike,24
+D00206,1/20/2026 20:47,Airport Road,5.5,Clear,4,1,Scooter,29
+D00207,1/20/2026 21:58,Tech Park,1.5,Clear,2,2,Motorbike,18
+D00208,1/21/2026 12:03,Airport Road,5.3,Cloudy,3,2,Scooter,26
+D00209,1/21/2026 12:50,Tech Park,1,Clear,3,2,Scooter,26
+D00210,1/21/2026 13:11,Airport Road,2.5,Cloudy,3,2,Scooter,21
+D00211,1/21/2026 15:32,Riverside,6.1,Clear,2,1,Scooter,30
+D00212,1/21/2026 16:37,Tech Park,2.3,Clear,3,3,Scooter,23
+D00213,1/21/2026 20:44,Tech Park,3.6,Clear,3,4,Scooter,24
+D00214,1/21/2026 21:13,Old City,3.5,Cloudy,3,3,Motorbike,15
+D00215,1/21/2026 21:37,Riverside,1.8,Clear,2,2,Bicycle,24
+D00216,1/21/2026 22:43,Riverside,1.2,Clear,2,2,Scooter,24
+D00217,1/22/2026 12:24,Airport Road,2.3,,3,1,Scooter,22
+D00218,1/22/2026 12:43,Airport Road,1.5,Rain,3,1,Scooter,17
+D00219,1/22/2026 12:50,University,0.9,Clear,3,1,Bicycle,17
+D00220,1/22/2026 13:39,Riverside,3.7,Cloudy,4,2,Motorbike,33
+D00221,1/22/2026 14:51,Tech Park,2.2,Rain,1,2,Motorbike,20
+D00222,1/22/2026 16:55,Old City,2.8,Cloudy,1,1,Bicycle,21
+D00223,1/22/2026 18:19,University,6.3,Clear,3,3,Scooter,30
+D00224,1/22/2026 18:48,Airport Road,4.2,Cloudy,3,1,Scooter,25
+D00225,1/22/2026 19:16,Old City,2.7,Clear,4,1,Motorbike,32
+D00226,1/22/2026 19:29,Riverside,5.5,Clear,4,5,Motorbike,41
+D00227,1/22/2026 20:38,Riverside,5.3,Clear,3,3,Motorbike,40
+D00228,1/23/2026 10:06,Riverside,4.1,Clear,3,2,Scooter,26
+D00229,1/23/2026 10:09,Old City,3,Rain,3,2,Scooter,20
+D00230,1/23/2026 10:59,Airport Road,5.2,Rain,3,1,Scooter,32
+D00231,1/23/2026 13:21,Tech Park,7.4,Clear,3,1,Motorbike,38
+D00232,1/23/2026 14:03,Tech Park,6.7,Clear,2,3,Motorbike,38
+D00233,1/23/2026 16:37,University,3.5,Clear,3,1,Motorbike,21
+D00234,1/23/2026 18:42,Riverside,3.5,Cloudy,4,2,Scooter,35
+D00235,1/23/2026 19:09,Tech Park,2.9,Heavy rain,5,4,Scooter,9
+D00236,1/23/2026 20:25,Riverside,4.1,Clear,4,4,Scooter,37
+D00237,1/23/2026 21:22,Airport Road,2.8,Clear,3,4,Bicycle,27
+D00238,1/24/2026 10:46,Tech Park,2.6,Clear,4,2,Scooter,18
+D00239,1/24/2026 12:20,Tech Park,1.3,Clear,2,4,Scooter,15
+D00240,1/24/2026 12:45,Tech Park,1.8,Clear,3,2,Scooter,14
+D00241,1/24/2026 13:36,University,2.9,Clear,3,1,Motorbike,22
+D00242,1/24/2026 14:48,Tech Park,2.3,Clear,1,2,Scooter,26
+D00243,1/24/2026 17:45,Tech Park,2.4,Clear,2,2,Motorbike,26
+D00244,1/24/2026 19:03,University,2,Rain,5,1,Bicycle,30
+D00245,1/24/2026 20:02,Old City,6.8,Rain,5,1,Scooter,80
+D00246,1/24/2026 21:42,Riverside,1,Clear,3,2,Scooter,18
+D00247,1/24/2026 22:38,Airport Road,2.3,Heavy rain,1,1,Bicycle,24
+D00248,1/24/2026 22:41,Tech Park,3.8,,3,8,Motorbike,38
+D00249,1/25/2026 8:37,Riverside,1.8,Cloudy,2,3,Scooter,25
+D00250,1/25/2026 8:48,Old City,2.7,,3,4,Motorbike,33
+D00251,1/25/2026 9:53,Riverside,3.4,Heavy rain,3,8,Bicycle,50
+D00252,1/25/2026 11:33,Tech Park,3.4,Cloudy,1,7,Scooter,32
+D00253,1/25/2026 11:49,University,8.4,Clear,1,2,Motorbike,37
+D00254,1/25/2026 13:46,Tech Park,7.7,Clear,,3,Scooter,36
+D00255,1/25/2026 14:45,University,4.3,Clear,2,8,Scooter,33
+D00256,1/25/2026 16:36,Riverside,0.9,Clear,3,5,Scooter,17
+D00257,1/25/2026 19:55,Airport Road,1.5,Clear,4,2,Motorbike,23
+D00258,1/25/2026 21:18,Riverside,2.9,Clear,2,3,Bicycle,28
+D00259,1/25/2026 22:32,Airport Road,2.7,Clear,3,1,Motorbike,28
+D00260,1/26/2026 8:41,Airport Road,4.3,Clear,2,5,Motorbike,30
+D00261,1/26/2026 13:15,Riverside,1.1,Heavy rain,3,1,Motorbike,10
+D00262,1/26/2026 13:16,Tech Park,1.6,Cloudy,3,4,Bicycle,24
+D00263,1/26/2026 13:29,Airport Road,1.6,Clear,4,3,Scooter,23
+D00264,1/26/2026 13:31,Old City,2.2,Rain,,1,Scooter,17
+D00265,1/26/2026 13:58,Riverside,4.6,Clear,4,4,Motorbike,31
+D00266,1/26/2026 13:58,Airport Road,3.9,Heavy rain,2,2,Scooter,27
+D00267,1/26/2026 17:38,Riverside,1.9,Cloudy,4,2,Motorbike,21
+D00268,1/26/2026 18:15,Tech Park,12,Cloudy,2,6,Motorbike,52
+D00269,1/26/2026 18:28,Airport Road,2.8,Heavy rain,3,4,Scooter,35
+D00270,1/26/2026 20:39,University,6.3,Cloudy,2,3,Motorbike,36
+D00271,1/26/2026 21:53,Tech Park,1.2,Clear,3,8,Motorbike,31
+D00272,1/26/2026 22:11,Airport Road,2,Clear,1,2,Bicycle,22
+D00273,1/27/2026 8:43,Tech Park,2.7,Rain,1,1,Scooter,29
+D00274,1/27/2026 9:20,University,4.3,Heavy rain,3,3,Motorbike,37
+D00275,1/27/2026 11:38,University,14,Clear,3,2,Motorbike,58
+D00276,1/27/2026 12:22,Airport Road,6.8,Cloudy,3,2,Motorbike,38
+D00277,1/27/2026 13:09,Tech Park,1.9,Clear,2,1,Bicycle,28
+D00278,1/27/2026 13:40,Riverside,1.3,Heavy rain,3,1,Bicycle,16
+D00279,1/27/2026 14:27,Tech Park,6.8,Cloudy,1,1,Motorbike,43
+D00280,1/27/2026 18:19,Old City,6,Rain,3,3,Motorbike,52
+D00281,1/27/2026 20:05,Tech Park,4.8,Clear,3,2,Scooter,37
+D00282,1/27/2026 21:05,Tech Park,5.5,Clear,2,2,Motorbike,32
+D00283,1/27/2026 21:22,Tech Park,3.7,Cloudy,2,2,Scooter,25
+D00284,1/27/2026 22:33,Riverside,2.8,Clear,2,5,Bicycle,36
+D00285,1/27/2026 22:53,Airport Road,2.2,Cloudy,3,1,Bicycle,22
+D00286,1/28/2026 8:06,Riverside,1.3,Clear,2,3,Motorbike,14
+D00287,1/28/2026 8:45,Old City,1.8,Clear,3,3,Bicycle,20
+D00288,1/28/2026 12:03,Airport Road,4,Clear,3,1,Scooter,26
+D00289,1/28/2026 12:23,Tech Park,3.2,Cloudy,2,1,Scooter,24
+D00290,1/28/2026 12:28,Riverside,4.1,Heavy rain,3,3,Scooter,32
+D00291,1/28/2026 13:32,Old City,3.8,Clear,4,1,Scooter,40
+D00292,1/28/2026 13:38,Tech Park,3.7,Cloudy,3,6,Scooter,27
+D00293,1/28/2026 18:31,Old City,8.5,Clear,4,1,Scooter,59
+D00294,1/28/2026 18:36,Tech Park,2.4,Clear,3,2,Motorbike,29
+D00295,1/28/2026 19:18,Riverside,5.6,Cloudy,3,3,Scooter,33
+D00296,1/28/2026 20:38,Riverside,4.8,Rain,2,1,Scooter,33
+D00297,1/28/2026 22:39,Tech Park,5.8,Cloudy,2,3,Motorbike,35
+D00298,1/29/2026 9:56,Riverside,7.6,Heavy rain,2,2,Scooter,53
+D00299,1/29/2026 9:57,Riverside,2.1,,4,6,Scooter,22
+D00300,1/29/2026 11:17,Airport Road,1.2,Clear,3,3,Motorbike,17
+D00301,1/29/2026 12:16,Airport Road,4.7,Rain,3,7,Motorbike,33
+D00302,1/29/2026 17:02,Airport Road,2.7,Cloudy,5,1,Scooter,26
+D00303,1/29/2026 20:30,Old City,1.7,Clear,4,1,Bicycle,19
+D00304,1/29/2026 20:45,University,1.9,,3,2,Bicycle,27
+D00305,1/29/2026 20:50,Tech Park,4.3,Clear,,2,Scooter,35
+D00306,1/29/2026 21:40,Old City,2,Cloudy,3,3,Motorbike,24
+D00307,1/29/2026 21:58,Old City,2.3,Clear,3,4,Scooter,36
+D00308,1/30/2026 12:49,Old City,1.8,Clear,2,2,Scooter,26
+D00309,1/30/2026 13:17,Tech Park,3.5,Cloudy,2,1,Scooter,15
+D00310,1/30/2026 13:46,Airport Road,7.4,Clear,3,2,Motorbike,38
+D00311,1/30/2026 14:27,Old City,5.6,Cloudy,3,6,Scooter,36
+D00312,1/30/2026 20:37,Riverside,3.8,Clear,3,4,Motorbike,34
+D00313,1/30/2026 20:40,Tech Park,3.1,Rain,2,4,Scooter,32
+D00314,1/30/2026 21:23,Tech Park,3.3,Clear,2,1,Motorbike,24
+D00315,1/31/2026 11:45,Tech Park,12.1,Cloudy,2,1,Scooter,45
+D00316,1/31/2026 12:29,Old City,2.2,Clear,4,2,Scooter,22
+D00317,1/31/2026 13:16,University,2.4,Clear,1,3,Bicycle,31
+D00318,1/31/2026 14:59,University,1.7,Rain,2,2,Scooter,22
+D00319,1/31/2026 17:01,Riverside,2.5,Heavy rain,4,7,Scooter,45
+D00320,1/31/2026 18:55,Riverside,3,Clear,2,4,Scooter,28
+D00321,1/31/2026 19:45,Old City,4.3,Clear,5,5,Scooter,39
+D00322,1/31/2026 20:13,University,2.5,Heavy rain,3,2,Bicycle,25
+D00323,1/31/2026 23:20,University,2.4,Heavy rain,1,2,Bicycle,27
+D00324,2/1/2026 9:06,Airport Road,7.2,Clear,3,4,Motorbike,43
+D00325,2/1/2026 12:46,University,7,Clear,3,3,Motorbike,28
+D00326,2/1/2026 13:51,University,4.7,Cloudy,2,4,Motorbike,31
+D00327,2/1/2026 13:52,Tech Park,2.4,Clear,4,2,Scooter,27
+D00328,2/1/2026 14:36,Riverside,6.6,Cloudy,1,1,Scooter,35
+D00329,2/1/2026 14:58,Old City,3,Heavy rain,3,1,Bicycle,53
+D00330,2/1/2026 16:16,University,2.2,Cloudy,1,2,Motorbike,22
+D00331,2/1/2026 16:20,Airport Road,1.3,Rain,2,3,Motorbike,17
+D00332,2/1/2026 19:38,Airport Road,1.6,Clear,5,4,Motorbike,27
+D00333,2/1/2026 19:44,University,6.2,Clear,3,2,Motorbike,43
+D00334,2/1/2026 19:45,Tech Park,1.2,Clear,4,1,Bicycle,31
+D00335,2/1/2026 20:15,Riverside,2.5,Heavy rain,2,3,Motorbike,46
+D00336,2/1/2026 21:09,Tech Park,4.5,Rain,3,2,Motorbike,33
+D00337,2/1/2026 21:54,Airport Road,2.6,Heavy rain,2,1,Scooter,38
+D00338,2/1/2026 22:05,Old City,1.3,Cloudy,2,3,Scooter,25
+D00339,2/2/2026 11:35,Riverside,1.5,Clear,1,2,Bicycle,18
+D00340,2/2/2026 12:24,Tech Park,2.9,Cloudy,3,2,Bicycle,25
+D00341,2/2/2026 12:40,Old City,0.9,Clear,2,7,Motorbike,19
+D00342,2/2/2026 13:23,Tech Park,2.4,Clear,2,2,Motorbike,23
+D00343,2/2/2026 13:26,Old City,4,Clear,3,2,Scooter,27
+D00344,2/2/2026 13:53,Airport Road,4.1,Clear,4,1,Motorbike,36
+D00345,2/2/2026 15:44,Airport Road,1.5,Rain,3,2,Scooter,23
+D00346,2/2/2026 16:07,Tech Park,4.3,Clear,1,4,Scooter,31
+D00347,2/2/2026 16:15,University,2.2,Heavy rain,3,2,Motorbike,31
+D00348,2/2/2026 19:06,Tech Park,3.9,Rain,5,1,Scooter,35
+D00349,2/2/2026 19:18,Airport Road,2.2,Clear,4,3,Bicycle,30
+D00350,2/2/2026 19:27,Airport Road,1.9,Clear,5,2,Bicycle,26
+D00351,2/2/2026 19:58,Tech Park,3.8,Clear,3,2,Motorbike,30
+D00352,2/2/2026 19:59,Riverside,1.4,Rain,4,3,Scooter,53
+D00353,2/2/2026 21:23,Airport Road,5.4,Heavy rain,2,1,Scooter,32
+D00354,2/2/2026 21:30,Old City,9.7,Clear,2,3,Scooter,41
+D00355,2/2/2026 21:31,Tech Park,1.2,Clear,3,3,Scooter,11
+D00356,2/2/2026 21:58,Riverside,1.5,Clear,1,4,Motorbike,22
+D00357,2/3/2026 10:45,Tech Park,3.5,Rain,4,1,Scooter,33
+D00358,2/3/2026 12:10,Old City,3.8,Cloudy,2,3,Scooter,39
+D00359,2/3/2026 13:20,Tech Park,2.9,Cloudy,,6,Bicycle,28
+D00360,2/3/2026 15:38,Tech Park,2.6,Clear,2,2,Motorbike,27
+D00361,2/3/2026 18:16,Tech Park,2.4,Rain,3,1,Motorbike,27
+D00362,2/3/2026 18:57,Old City,3.8,Clear,4,4,Motorbike,34
+D00363,2/3/2026 19:48,Old City,3.2,Clear,4,5,Bicycle,37
+D00364,2/3/2026 20:49,Tech Park,1.4,Cloudy,3,1,Bicycle,23
+D00365,2/4/2026 8:04,Old City,3.1,Cloudy,4,3,Scooter,37
+D00366,2/4/2026 9:30,Airport Road,6.1,Cloudy,4,6,Motorbike,37
+D00367,2/4/2026 11:37,Old City,4.8,Clear,1,2,Scooter,29
+D00368,2/4/2026 15:39,University,8.7,Rain,1,5,Scooter,41
+D00369,2/4/2026 20:38,Old City,12,Cloudy,3,2,Motorbike,71
+D00370,2/4/2026 21:12,Old City,11.9,Cloudy,3,1,Scooter,59
+D00371,2/4/2026 21:34,Old City,3.2,Cloudy,4,3,Bicycle,36
+D00372,2/4/2026 22:37,Airport Road,2,Clear,3,2,Motorbike,22
+D00373,2/5/2026 12:31,Tech Park,2.3,,3,7,Motorbike,37
+D00374,2/5/2026 13:35,University,2.8,Cloudy,3,1,Scooter,25
+D00375,2/5/2026 13:45,University,4.2,Clear,3,2,Scooter,31
+D00376,2/5/2026 20:21,Riverside,5.5,Clear,2,3,Motorbike,31
+D00377,2/5/2026 21:06,Airport Road,2,Rain,3,2,Scooter,20
+D00378,2/5/2026 21:22,Old City,6.5,Cloudy,3,6,Scooter,47
+D00379,2/5/2026 21:48,Tech Park,1.9,Clear,3,3,Bicycle,27
+D00380,2/6/2026 9:30,Tech Park,3.5,Clear,5,4,Motorbike,31
+D00381,2/6/2026 12:50,Tech Park,2,Clear,2,2,Scooter,18
+D00382,2/6/2026 13:22,University,3.7,Cloudy,4,1,Motorbike,30
+D00383,2/6/2026 13:46,University,4.3,Rain,3,6,Motorbike,28
+D00384,2/6/2026 15:01,Airport Road,3.6,Rain,1,2,Motorbike,29
+D00385,2/6/2026 16:11,Riverside,2.1,Cloudy,3,1,Motorbike,23
+D00386,2/6/2026 21:02,University,1,Rain,4,5,Motorbike,23
+D00387,2/6/2026 22:06,Tech Park,2.2,Clear,2,2,Scooter,33
+D00388,2/6/2026 22:16,Airport Road,3.2,Heavy rain,1,1,Scooter,30
+D00389,2/7/2026 9:09,University,1.7,Clear,3,2,Scooter,16
+D00390,2/7/2026 12:23,Old City,6.1,Cloudy,3,1,Motorbike,31
+D00391,2/7/2026 12:59,Riverside,3.5,Cloudy,3,1,Scooter,21
+D00392,2/7/2026 16:38,Old City,8.7,Heavy rain,3,5,Scooter,69
+D00393,2/7/2026 19:06,Riverside,5.1,Clear,4,4,Motorbike,44
+D00394,2/7/2026 19:06,Riverside,3.2,Clear,3,1,Bicycle,29
+D00395,2/7/2026 19:32,Old City,3.7,Cloudy,4,1,Motorbike,44
+D00396,2/7/2026 19:41,University,5,Rain,5,4,Motorbike,49
+D00397,2/7/2026 20:06,Airport Road,8.8,Heavy rain,4,1,Motorbike,62
+D00398,2/7/2026 21:34,Airport Road,0.9,Clear,2,1,Scooter,25
+D00399,2/7/2026 21:51,Tech Park,1.7,Clear,3,1,Motorbike,28
+D00400,2/7/2026 21:56,University,2.3,Cloudy,3,5,Motorbike,34
+D00401,2/8/2026 9:07,Old City,4.6,Cloudy,4,3,Scooter,40
+D00402,2/8/2026 11:04,Airport Road,1.3,Cloudy,3,5,Scooter,47
+D00403,2/8/2026 11:16,Airport Road,1.5,Clear,2,3,Scooter,22
+D00404,2/8/2026 12:30,University,7.2,Clear,2,3,Scooter,28
+D00405,2/8/2026 12:42,Riverside,9.2,Heavy rain,2,2,Scooter,58
+D00406,2/8/2026 16:51,Tech Park,2.3,Clear,3,8,Motorbike,27
+D00407,2/8/2026 18:02,University,4.6,Clear,2,3,Scooter,30
+D00408,2/8/2026 18:39,Old City,5.7,Cloudy,3,2,Motorbike,44
+D00409,2/8/2026 20:25,Tech Park,4.5,Clear,2,1,Scooter,29
+D00410,2/8/2026 20:32,Tech Park,5.2,Cloudy,3,1,Motorbike,32
+D00411,2/8/2026 20:43,Tech Park,2.6,Clear,2,2,Motorbike,25
+D00412,2/8/2026 22:30,Riverside,0.9,Cloudy,3,3,Scooter,18
+D00413,2/8/2026 22:31,Riverside,2.5,Clear,2,5,Bicycle,33
+D00414,2/8/2026 22:54,University,3.8,Clear,1,3,Scooter,27
+D00415,2/9/2026 13:31,Riverside,1.6,Cloudy,3,2,Scooter,25
+D00416,2/9/2026 13:31,Riverside,2.8,Clear,2,1,Motorbike,10
+D00417,2/9/2026 15:01,Airport Road,9.1,Cloudy,1,3,Motorbike,36
+D00418,2/9/2026 16:19,Tech Park,2.5,Clear,2,1,Bicycle,25
+D00419,2/9/2026 18:12,Old City,5.9,Cloudy,4,4,Motorbike,40
+D00420,2/9/2026 18:33,Tech Park,1.6,Rain,3,8,Bicycle,34
+D00421,2/9/2026 19:47,University,0.8,Cloudy,3,4,Scooter,25
+D00422,2/9/2026 20:32,Tech Park,0.7,Rain,3,5,Scooter,16
+D00423,2/9/2026 20:35,University,5.6,,3,2,Scooter,36
+D00424,2/10/2026 10:29,Old City,0.9,Rain,3,1,Motorbike,24
+D00425,2/10/2026 11:02,Old City,1.8,Clear,2,3,Scooter,27
+D00426,2/10/2026 18:54,Tech Park,3.3,Heavy rain,4,2,Motorbike,36
+D00427,2/10/2026 20:08,Old City,4.4,Cloudy,3,1,Motorbike,46
+D00428,2/10/2026 20:11,Airport Road,1.7,Rain,4,1,Scooter,22
+D00429,2/10/2026 20:51,Tech Park,3.6,Heavy rain,3,3,Scooter,28
+D00430,2/10/2026 21:14,University,2.8,Rain,3,5,Scooter,23
+D00431,2/10/2026 21:26,University,3,Heavy rain,3,3,Bicycle,40
+D00432,2/10/2026 23:33,Airport Road,3.1,Clear,3,1,Bicycle,29
+D00433,2/10/2026 23:44,Old City,3.5,Cloudy,5,5,Motorbike,27
+D00434,2/11/2026 11:23,Riverside,5.1,Rain,2,1,Motorbike,34
+D00435,2/11/2026 12:14,Tech Park,2.6,Cloudy,3,4,Bicycle,23
+D00436,2/11/2026 12:25,Tech Park,2.1,Heavy rain,1,3,Scooter,26
+D00437,2/11/2026 12:33,Airport Road,1.7,Cloudy,2,3,Bicycle,17
+D00438,2/11/2026 12:42,Riverside,1.9,Cloudy,2,2,Scooter,20
+D00439,2/11/2026 12:56,Old City,5.7,Rain,4,4,Motorbike,59
+D00440,2/11/2026 13:02,Tech Park,3.5,Cloudy,3,7,Scooter,41
+D00441,2/11/2026 14:08,Old City,1.8,Rain,4,1,Scooter,34
+D00442,2/11/2026 14:35,Tech Park,3.3,Rain,1,4,Scooter,23
+D00443,2/11/2026 15:11,University,7,Heavy rain,2,1,Scooter,40
+D00444,2/11/2026 15:32,University,3.6,Clear,2,3,Scooter,25
+D00445,2/11/2026 16:01,Tech Park,7,Clear,1,2,Motorbike,36
+D00446,2/11/2026 17:35,Riverside,1,Heavy rain,3,1,Bicycle,25
+D00447,2/11/2026 19:07,Airport Road,2.1,Cloudy,4,5,Bicycle,28
+D00448,2/11/2026 19:40,Old City,1.4,Clear,5,1,Scooter,16
+D00449,2/11/2026 20:27,Airport Road,4.4,Clear,3,8,Motorbike,35
+D00450,2/11/2026 20:51,Old City,3.5,Heavy rain,3,1,Scooter,26
+D00451,2/11/2026 20:53,University,2.7,Clear,4,3,Motorbike,27
+D00452,2/11/2026 21:41,Tech Park,4.9,Cloudy,3,2,Scooter,33
+D00453,2/12/2026 10:40,Tech Park,3.2,Clear,3,1,Bicycle,31
+D00454,2/12/2026 11:25,Old City,8,Heavy rain,2,1,Scooter,70
+D00455,2/12/2026 11:32,Riverside,6.2,Clear,2,2,Scooter,35
+D00456,2/12/2026 12:40,Riverside,3.6,Rain,4,7,Motorbike,37
+D00457,2/12/2026 12:48,Riverside,1.8,Heavy rain,1,7,Motorbike,31
+D00458,2/12/2026 13:21,Tech Park,1.4,Clear,4,1,Bicycle,19
+D00459,2/12/2026 13:36,Riverside,4.2,Clear,4,4,Scooter,34
+D00460,2/12/2026 17:58,Airport Road,1.4,Clear,3,2,Scooter,14
+D00461,2/12/2026 20:06,University,4.3,Heavy rain,,5,Scooter,33
+D00462,2/12/2026 20:29,Airport Road,1.3,Clear,3,5,Scooter,28
+D00463,2/12/2026 20:40,Old City,3.8,Heavy rain,5,3,Motorbike,28
+D00464,2/12/2026 21:02,Tech Park,4.3,Clear,3,3,Motorbike,32
+D00465,2/13/2026 9:24,University,4.3,Clear,3,2,Scooter,24
+D00466,2/13/2026 13:18,Tech Park,1.2,Clear,2,2,Scooter,15
+D00467,2/13/2026 17:42,Airport Road,3,Cloudy,3,2,Bicycle,26
+D00468,2/13/2026 19:14,Airport Road,2.3,Heavy rain,3,3,Motorbike,9
+D00469,2/13/2026 20:07,Airport Road,2,Cloudy,3,2,Bicycle,31
+D00470,2/13/2026 20:32,Tech Park,6.4,Clear,4,2,Scooter,37
+D00471,2/13/2026 21:14,Tech Park,1.5,Clear,3,3,Scooter,20
+D00472,2/13/2026 21:43,Tech Park,2.6,Clear,3,8,Scooter,23
+D00473,2/13/2026 23:38,University,6.3,Clear,2,1,Scooter,33
+D00474,2/14/2026 12:01,Airport Road,6.1,Rain,3,4,Scooter,34
+D00475,2/14/2026 12:20,University,2.7,Clear,1,1,Motorbike,30
+D00476,2/14/2026 12:35,Riverside,5.9,Cloudy,1,2,Scooter,39
+D00477,2/14/2026 13:24,Riverside,5.9,Cloudy,4,1,Motorbike,39
+D00478,2/14/2026 13:26,Tech Park,5,Heavy rain,3,2,Scooter,32
+D00479,2/14/2026 13:44,Airport Road,4.2,Cloudy,4,1,Motorbike,30
+D00480,2/14/2026 15:05,Airport Road,2.8,Clear,2,2,Bicycle,25
+D00481,2/14/2026 15:37,University,10.1,Clear,2,1,Scooter,42
+D00482,2/14/2026 17:43,Old City,1.8,Clear,5,3,Motorbike,27
+D00483,2/14/2026 17:47,University,6.4,Cloudy,3,4,Motorbike,33
+D00484,2/14/2026 18:31,Riverside,4.3,Clear,5,2,Motorbike,38
+D00485,2/14/2026 18:48,Tech Park,1.2,Clear,3,2,Bicycle,18
+D00486,2/14/2026 21:38,Airport Road,2.6,Clear,3,3,Scooter,29
+D00487,2/14/2026 21:40,Tech Park,5.4,Cloudy,2,8,Motorbike,41
+D00488,2/14/2026 23:38,Riverside,2.1,Rain,3,2,Bicycle,26
+D00489,2/15/2026 11:27,Airport Road,2.7,Rain,3,1,Motorbike,19
+D00490,2/15/2026 14:49,University,2.1,Clear,2,1,Bicycle,23
+D00491,2/15/2026 21:10,Riverside,3.1,Cloudy,3,3,Scooter,31
+D00492,2/15/2026 21:59,Tech Park,2.6,Rain,1,1,Bicycle,34
+D00493,2/16/2026 8:22,Old City,2.6,Clear,4,3,Motorbike,35
+D00494,2/16/2026 9:46,Tech Park,4.1,Cloudy,3,1,Scooter,26
+D00495,2/16/2026 13:47,Tech Park,1.3,Cloudy,2,2,Scooter,23
+D00496,2/16/2026 18:27,University,1.8,Cloudy,4,1,Motorbike,21
+D00497,2/16/2026 20:07,Tech Park,1.3,Rain,2,2,Motorbike,11
+D00498,2/16/2026 22:22,Tech Park,2.5,Clear,1,1,Motorbike,20
+D00499,2/16/2026 23:12,Airport Road,9.9,Cloudy,2,2,Scooter,41
+D00500,2/17/2026 10:24,Airport Road,1.7,Rain,2,4,Bicycle,27
+D00501,2/17/2026 10:32,Tech Park,2.9,Clear,2,7,Scooter,29
+D00502,2/17/2026 11:13,University,5.3,Clear,1,3,Scooter,29
+D00503,2/17/2026 12:25,Airport Road,2.6,Clear,2,2,Scooter,28
+D00504,2/17/2026 13:48,Tech Park,2.5,Cloudy,3,3,Motorbike,25
+D00505,2/17/2026 18:55,Riverside,0.6,Cloudy,2,1,Scooter,20
+D00506,2/17/2026 21:25,Tech Park,2.2,Rain,4,2,Bicycle,18
+D00507,2/17/2026 21:29,Riverside,2.2,Clear,2,2,Scooter,21
+D00508,2/17/2026 21:46,Old City,8.9,Clear,4,1,Scooter,45
+D00509,2/17/2026 21:46,Tech Park,1.6,Clear,2,4,Bicycle,22
+D00510,2/17/2026 21:54,Tech Park,1.9,Heavy rain,3,1,Scooter,36
+D00511,2/17/2026 21:57,Riverside,2.2,Clear,2,3,Motorbike,36
+D00512,2/17/2026 22:41,Riverside,3,Cloudy,2,1,Scooter,22
+D00513,2/17/2026 23:00,University,2.7,Rain,3,6,Bicycle,33
+D00514,2/18/2026 13:25,Old City,3.5,Clear,3,1,Scooter,32
+D00515,2/18/2026 14:21,Riverside,1.1,Clear,1,2,Motorbike,11
+D00516,2/18/2026 17:36,Old City,3.7,Clear,5,1,Scooter,29
+D00517,2/18/2026 19:55,Old City,1.7,Clear,5,1,Bicycle,31
+D00518,2/18/2026 22:44,Riverside,5.9,Clear,1,8,Scooter,42
+D00519,2/19/2026 13:07,Tech Park,3.1,Clear,3,2,Bicycle,25
+D00520,2/19/2026 14:32,Airport Road,2.3,Clear,2,2,Scooter,26
+D00521,2/19/2026 14:44,Airport Road,6.1,Rain,1,1,Scooter,27
+D00522,2/19/2026 18:00,Old City,4.8,Clear,2,2,Motorbike,36
+D00523,2/19/2026 19:35,Airport Road,1.2,Clear,,2,Bicycle,13
+D00524,2/19/2026 19:52,Riverside,2.4,Clear,4,2,Scooter,24
+D00525,2/19/2026 21:16,Old City,4.5,Rain,3,1,Scooter,33
+D00526,2/19/2026 21:39,Old City,2.4,Rain,4,3,Scooter,19
+D00527,2/19/2026 21:45,University,2.1,Cloudy,3,2,Scooter,26
+D00528,2/19/2026 22:30,Airport Road,3.6,Clear,2,1,Motorbike,15
+D00529,2/20/2026 12:04,Tech Park,4.5,Cloudy,3,1,Scooter,31
+D00530,2/20/2026 12:45,Airport Road,2.9,Rain,2,2,Scooter,22
+D00531,2/20/2026 13:15,University,6.3,Cloudy,3,1,Scooter,41
+D00532,2/20/2026 13:47,Airport Road,2.5,Clear,3,8,Scooter,23
+D00533,2/20/2026 18:03,Airport Road,2.3,Cloudy,3,1,Motorbike,24
+D00534,2/20/2026 20:26,Tech Park,2.3,Clear,3,2,Bicycle,33
+D00535,2/20/2026 20:38,Old City,3.1,Clear,2,3,Scooter,31
+D00536,2/20/2026 21:23,Tech Park,4.7,Cloudy,4,6,Scooter,44
+D00537,2/20/2026 22:37,Airport Road,2.3,Clear,3,2,Scooter,18
+D00538,2/21/2026 10:26,Airport Road,7.1,Cloudy,3,3,Scooter,39
+D00539,2/21/2026 10:38,Tech Park,2.6,Clear,5,1,Bicycle,26
+D00540,2/21/2026 11:43,Old City,1.1,Clear,3,5,Motorbike,18
+D00541,2/21/2026 13:34,Airport Road,5.1,Clear,4,6,Scooter,28
+D00542,2/21/2026 18:19,Old City,2.3,Cloudy,4,1,Scooter,24
+D00543,2/21/2026 18:37,University,2.3,Clear,4,6,Motorbike,23
+D00544,2/21/2026 19:12,Riverside,5.1,Clear,5,5,Scooter,54
+D00545,2/21/2026 19:25,Riverside,4.2,Rain,4,2,Scooter,36
+D00546,2/21/2026 19:41,Riverside,5.6,Heavy rain,4,3,Scooter,44
+D00547,2/21/2026 20:34,Old City,7,Heavy rain,3,3,Scooter,59
+D00548,2/21/2026 22:09,Riverside,5.3,Rain,2,1,Scooter,31
+D00549,2/22/2026 8:23,University,2,Clear,3,1,Bicycle,21
+D00550,2/22/2026 12:09,Airport Road,3.6,Clear,2,2,Scooter,32
+D00551,2/22/2026 12:14,University,4.8,Clear,2,2,Scooter,28
+D00552,2/22/2026 12:29,Tech Park,3.5,Clear,3,2,Motorbike,32
+D00553,2/22/2026 12:30,Old City,3.1,Clear,3,2,Bicycle,31
+D00554,2/22/2026 13:28,University,4,Cloudy,4,1,Scooter,26
+D00555,2/22/2026 14:57,Airport Road,3,Cloudy,2,2,Bicycle,27
+D00556,2/22/2026 15:18,Old City,1.9,Clear,3,2,Motorbike,20
+D00557,2/22/2026 15:34,Riverside,2.6,Clear,3,3,Motorbike,28
+D00558,2/22/2026 16:29,Tech Park,5.2,Clear,2,2,Motorbike,38
+D00559,2/22/2026 16:34,University,1.8,Cloudy,2,1,Scooter,18
+D00560,2/22/2026 16:56,Old City,2.5,Cloudy,3,1,Motorbike,25
+D00561,2/22/2026 18:54,Riverside,6.2,Cloudy,3,2,Scooter,34
+D00562,2/22/2026 20:06,Airport Road,3.1,Rain,3,2,Motorbike,27
+D00563,2/22/2026 20:44,Riverside,1.7,Rain,3,1,Motorbike,19
+D00564,2/22/2026 20:47,Airport Road,1.5,Heavy rain,3,7,Bicycle,44
+D00565,2/22/2026 20:49,Riverside,1.7,Clear,1,3,Motorbike,22
+D00566,2/22/2026 22:34,University,3.8,Clear,2,1,Scooter,31
+D00567,2/23/2026 8:07,Old City,1.1,Cloudy,3,2,Motorbike,20
+D00568,2/23/2026 8:53,Tech Park,3,Rain,1,3,Scooter,26
+D00569,2/23/2026 9:22,Riverside,3,Clear,3,4,Motorbike,32
+D00570,2/23/2026 12:33,Tech Park,2.9,Rain,3,1,Bicycle,35
+D00571,2/23/2026 12:34,Tech Park,3,Heavy rain,3,5,Motorbike,21
+D00572,2/23/2026 13:31,Airport Road,2.1,Heavy rain,4,1,Motorbike,13
+D00573,2/23/2026 16:00,Airport Road,4,Clear,1,2,Scooter,23
+D00574,2/23/2026 16:01,Tech Park,2.6,Heavy rain,2,1,Scooter,25
+D00575,2/23/2026 16:43,University,5.1,Clear,2,5,Motorbike,32
+D00576,2/23/2026 16:56,University,1.4,Cloudy,2,3,Motorbike,28
+D00577,2/23/2026 17:05,Riverside,1.7,Clear,5,3,Motorbike,25
+D00578,2/23/2026 18:44,Tech Park,2.3,Rain,3,4,Scooter,21
+D00579,2/23/2026 19:55,Riverside,5.4,Clear,2,1,Scooter,23
+D00580,2/23/2026 20:17,Old City,7.2,Cloudy,4,1,Motorbike,59
+D00581,2/23/2026 20:55,Airport Road,3.4,Cloudy,1,7,Scooter,35
+D00582,2/23/2026 22:39,University,2.4,Clear,2,2,Motorbike,22
+D00583,2/24/2026 8:11,Tech Park,2.5,,,5,Scooter,32
+D00584,2/24/2026 11:10,University,2.6,Cloudy,2,1,Scooter,24
+D00585,2/24/2026 12:39,Riverside,2.5,Heavy rain,4,7,Scooter,36
+D00586,2/24/2026 14:14,Riverside,5,Cloudy,1,2,Scooter,29
+D00587,2/24/2026 14:26,Riverside,2.2,Cloudy,3,3,Bicycle,27
+D00588,2/24/2026 17:32,Old City,2.1,Cloudy,5,3,Motorbike,27
+D00589,2/24/2026 19:09,University,2.6,Clear,5,2,Motorbike,31
+D00590,2/24/2026 20:53,Riverside,4,Heavy rain,3,2,Scooter,35
+D00591,2/24/2026 21:00,University,3.5,Clear,3,2,Motorbike,23
+D00592,2/24/2026 21:15,Tech Park,3.5,Clear,4,1,Motorbike,28
+D00593,2/24/2026 21:42,Old City,4.1,Clear,4,5,Scooter,34
+D00594,2/24/2026 21:49,Airport Road,2.9,Clear,2,1,Scooter,12
+D00595,2/24/2026 23:18,Tech Park,2,Rain,1,2,Motorbike,13
+D00596,2/25/2026 10:32,Tech Park,2.5,Cloudy,4,5,Bicycle,28
+D00597,2/25/2026 11:10,Riverside,2.2,Cloudy,3,5,Scooter,20
+D00598,2/25/2026 12:46,Airport Road,5.5,Clear,2,2,Scooter,29
+D00599,2/25/2026 13:24,Riverside,2.1,Cloudy,,7,Bicycle,36
+D00600,2/25/2026 15:52,Old City,3.6,Clear,2,2,Motorbike,29
+D00601,2/25/2026 17:19,Riverside,2.9,Rain,3,3,Scooter,30
+D00602,2/25/2026 21:02,Tech Park,5.8,Clear,3,5,Motorbike,41
+D00603,2/25/2026 21:29,Airport Road,1.9,Clear,4,3,Scooter,22
+D00604,2/25/2026 23:07,Tech Park,4.8,Clear,1,1,Scooter,33
+D00605,2/26/2026 8:14,Airport Road,5.8,Clear,2,2,Scooter,36
+D00606,2/26/2026 11:19,University,13,Heavy rain,2,1,Scooter,63
+D00607,2/26/2026 13:27,Old City,1.8,Rain,3,2,Scooter,41
+D00608,2/26/2026 15:17,University,3.5,Clear,2,2,Motorbike,26
+D00609,2/26/2026 15:32,Airport Road,1.3,Cloudy,2,2,Scooter,22
+D00610,2/26/2026 16:13,University,1.5,Clear,1,2,Scooter,13
+D00611,2/26/2026 18:31,University,2.1,Clear,2,3,Bicycle,23
+D00612,2/26/2026 19:16,Riverside,3.3,Rain,5,5,Motorbike,42
+D00613,2/26/2026 19:19,Tech Park,2.6,Rain,4,1,Bicycle,28
+D00614,2/26/2026 19:28,Airport Road,1,Clear,3,1,Scooter,13
+D00615,2/26/2026 20:25,Tech Park,1.1,Cloudy,3,2,Motorbike,11
+D00616,2/26/2026 21:07,Old City,3.5,Heavy rain,4,5,Scooter,44
+D00617,2/26/2026 21:20,Old City,5.4,Cloudy,2,4,Scooter,50
+D00618,2/26/2026 21:42,Airport Road,3.2,Heavy rain,3,2,Motorbike,14
+D00619,2/26/2026 21:57,Riverside,3.2,Clear,1,2,Bicycle,27
+D00620,2/26/2026 21:57,University,4.8,Clear,2,1,Motorbike,27
+D00621,2/27/2026 11:54,Tech Park,6.6,Heavy rain,2,6,Scooter,35
+D00622,2/27/2026 12:15,Riverside,2.7,Clear,3,3,Scooter,30
+D00623,2/27/2026 13:28,Airport Road,1.3,Clear,2,1,Scooter,20
+D00624,2/27/2026 13:36,Riverside,1.6,Clear,2,4,Scooter,19
+D00625,2/27/2026 13:45,Airport Road,2.6,Rain,2,5,Motorbike,25
+D00626,2/27/2026 13:54,Riverside,2,Clear,3,2,Motorbike,15
+D00627,2/27/2026 15:46,Old City,1.5,Clear,2,3,Motorbike,22
+D00628,2/27/2026 19:31,Old City,3.6,Clear,5,2,Scooter,43
+D00629,2/27/2026 20:03,Airport Road,5.1,Clear,3,4,Scooter,37
+D00630,2/27/2026 20:09,Tech Park,1.2,Rain,3,1,Scooter,21
+D00631,2/27/2026 20:41,University,1.4,Clear,4,2,Motorbike,20
+D00632,2/27/2026 21:54,Tech Park,7.4,Cloudy,,1,Scooter,51
+D00633,3/1/2026 9:49,University,4.1,Cloudy,4,3,Motorbike,29
+D00634,3/1/2026 11:50,Airport Road,3.8,Clear,2,1,Scooter,20
+D00635,3/1/2026 12:04,Tech Park,3.3,Heavy rain,2,6,Bicycle,39
+D00636,3/1/2026 13:51,Riverside,3.1,Cloudy,4,1,Scooter,39
+D00637,3/1/2026 14:20,Old City,4.7,Clear,4,6,Scooter,43
+D00638,3/1/2026 14:24,Old City,2.1,Heavy rain,3,1,Motorbike,46
+D00639,3/1/2026 16:42,Airport Road,5,Clear,3,4,Scooter,32
+D00640,3/1/2026 18:36,Airport Road,1.1,Clear,2,3,Scooter,14
+D00641,3/1/2026 19:20,Airport Road,3.2,Clear,3,2,Bicycle,33
+D00642,3/1/2026 19:25,Riverside,5.6,Clear,5,1,Scooter,41
+D00643,3/1/2026 19:59,Riverside,2.4,Cloudy,,1,Motorbike,31
+D00644,3/1/2026 20:13,Airport Road,2.1,Cloudy,4,1,Bicycle,27
+D00645,3/1/2026 20:25,Riverside,2.3,Cloudy,3,1,Scooter,31
+D00646,3/1/2026 22:18,University,3.2,Clear,2,1,Scooter,20
+D00647,3/1/2026 22:34,Tech Park,3.2,Cloudy,2,2,Motorbike,32
+D00648,3/1/2026 22:49,Tech Park,4,Rain,1,7,Scooter,38
+D00649,3/2/2026 13:53,Old City,1.7,Rain,4,2,Scooter,27
+D00650,3/2/2026 14:05,Old City,5.9,Clear,2,2,Scooter,33
+D00651,3/2/2026 14:53,Airport Road,2.5,Cloudy,3,3,Motorbike,24
+D00652,3/2/2026 15:13,University,6.2,Clear,3,2,Motorbike,43
+D00653,3/2/2026 15:48,Old City,1,Clear,3,2,Scooter,19
+D00654,3/2/2026 16:44,Riverside,2.5,Clear,2,3,Motorbike,23
+D00655,3/2/2026 19:56,Airport Road,3.4,Rain,3,6,Bicycle,41
+D00656,3/2/2026 20:15,Riverside,2.2,Clear,3,2,Bicycle,25
+D00657,3/2/2026 20:41,Tech Park,6.6,Clear,3,4,Motorbike,37
+D00658,3/2/2026 21:07,University,3,Heavy rain,1,1,Motorbike,41
+D00659,3/2/2026 23:14,Riverside,2.1,Rain,2,3,Bicycle,33
+D00660,3/3/2026 11:22,Airport Road,1.1,Heavy rain,1,1,Scooter,23
+D00661,3/3/2026 14:51,Old City,3.8,Cloudy,1,1,Motorbike,25
+D00662,3/3/2026 16:10,Airport Road,4.5,Cloudy,4,1,Scooter,22
+D00663,3/3/2026 19:17,Airport Road,3.8,Clear,4,4,Scooter,19
+D00664,3/3/2026 20:15,Old City,5.9,Clear,4,1,Scooter,43
+D00665,3/3/2026 20:46,Riverside,5.9,Clear,4,1,Scooter,45
+D00666,3/3/2026 20:56,University,5.1,Clear,2,4,Scooter,26
+D00667,3/3/2026 21:37,Old City,1.3,Clear,4,1,Motorbike,39
+D00668,3/3/2026 21:41,Tech Park,5.9,Cloudy,3,1,Motorbike,31
+D00669,3/3/2026 21:43,Tech Park,3.8,Rain,5,2,Motorbike,33
+D00670,3/3/2026 23:51,University,3.9,Clear,1,3,Motorbike,28
+D00671,3/4/2026 9:09,Airport Road,2.4,Clear,3,4,Scooter,30
+D00672,3/4/2026 9:38,Tech Park,11,Cloudy,4,5,Motorbike,64
+D00673,3/4/2026 12:03,Airport Road,1.9,Clear,2,2,Scooter,18
+D00674,3/4/2026 13:01,Old City,1.1,Clear,5,2,Motorbike,17
+D00675,3/4/2026 13:02,Tech Park,2.2,Clear,4,1,Motorbike,26
+D00676,3/4/2026 13:10,Riverside,1.7,Clear,2,1,Bicycle,18
+D00677,3/4/2026 15:32,Tech Park,1.5,Rain,2,2,Motorbike,19
+D00678,3/4/2026 16:19,University,2.9,Clear,1,1,Motorbike,21
+D00679,3/4/2026 17:17,Airport Road,3.3,Clear,4,1,Motorbike,20
+D00680,3/4/2026 19:05,Tech Park,9.1,Clear,4,1,Scooter,51
+D00681,3/4/2026 19:07,Tech Park,1.3,Clear,2,6,Bicycle,25
+D00682,3/4/2026 19:12,Airport Road,3,Clear,4,7,Scooter,31
+D00683,3/4/2026 20:26,Old City,2.2,Clear,4,4,Scooter,27
+D00684,3/4/2026 20:32,Old City,5.8,Clear,3,3,Motorbike,52
+D00685,3/4/2026 20:50,Tech Park,2.7,Clear,3,2,Motorbike,17
+D00686,3/4/2026 21:44,Old City,3.5,Clear,3,1,Scooter,9
+D00687,3/5/2026 11:39,Airport Road,2.6,Clear,1,7,Motorbike,28
+D00688,3/5/2026 12:03,Tech Park,10.1,Cloudy,3,1,Scooter,46
+D00689,3/5/2026 12:37,Riverside,1.2,Clear,2,3,Bicycle,26
+D00690,3/5/2026 13:42,Old City,2.6,Rain,,5,Scooter,38
+D00691,3/5/2026 18:39,University,1.3,Clear,3,4,Scooter,23
+D00692,3/5/2026 19:25,Riverside,2.1,Cloudy,3,1,Scooter,22
+D00693,3/5/2026 20:40,University,3.6,Cloudy,2,1,Scooter,26
+D00694,3/5/2026 22:09,Airport Road,2.2,Clear,2,8,Motorbike,23
+D00695,3/5/2026 22:22,Tech Park,4,,3,2,Motorbike,32
+D00696,3/6/2026 12:01,Old City,1.8,Clear,3,2,Scooter,25
+D00697,3/6/2026 13:13,Old City,1.8,Rain,3,1,Motorbike,28
+D00698,3/6/2026 15:20,University,7.3,Heavy rain,1,1,Motorbike,29
+D00699,3/6/2026 16:13,Tech Park,1.2,Clear,3,3,Motorbike,23
+D00700,3/6/2026 17:00,Airport Road,3.9,Cloudy,4,6,Scooter,32
+D00701,3/6/2026 18:32,Riverside,1.5,Cloudy,2,2,Bicycle,14
+D00702,3/6/2026 19:34,Old City,1.3,Clear,5,3,Bicycle,24
+D00703,3/6/2026 21:00,Airport Road,4.8,Rain,2,2,Scooter,31
+D00704,3/7/2026 8:23,Tech Park,5.6,Clear,3,3,Scooter,38
+D00705,3/7/2026 9:35,University,1.2,Heavy rain,4,1,Bicycle,22
+D00706,3/7/2026 13:51,Tech Park,3.1,Clear,2,4,Motorbike,25
+D00707,3/7/2026 14:04,Tech Park,1.9,Cloudy,4,4,Bicycle,31
+D00708,3/7/2026 18:56,University,2.4,Rain,3,2,Motorbike,29
+D00709,3/7/2026 20:42,Tech Park,2.9,Clear,3,5,Scooter,39
+D00710,3/7/2026 22:19,Tech Park,2.1,Cloudy,1,2,Bicycle,25
+D00711,3/8/2026 12:04,Old City,1.5,Cloudy,4,6,Bicycle,32
+D00712,3/8/2026 12:08,Tech Park,2.5,Cloudy,2,2,Scooter,32
+D00713,3/8/2026 13:45,Riverside,4.6,Heavy rain,3,2,Motorbike,37
+D00714,3/8/2026 13:54,Tech Park,1.2,Rain,3,2,Motorbike,20
+D00715,3/8/2026 19:43,Airport Road,3.6,Clear,3,2,Motorbike,33
+D00716,3/8/2026 20:09,University,4.2,Clear,3,1,Scooter,33
+D00717,3/8/2026 20:33,Old City,2.6,Heavy rain,3,3,Bicycle,29
+D00718,3/8/2026 21:00,Old City,3.2,Cloudy,4,5,Scooter,48
+D00719,3/8/2026 21:07,Old City,4.1,Clear,4,5,Motorbike,37
+D00720,3/8/2026 21:49,Riverside,4.2,Cloudy,3,2,Motorbike,37
+D00721,3/8/2026 22:00,Airport Road,1.6,Cloudy,2,6,Scooter,24
+D00722,3/8/2026 22:06,Airport Road,1.6,Clear,2,1,Scooter,21
+D00723,3/8/2026 22:22,Tech Park,1.3,Rain,2,3,Scooter,15
+D00724,3/8/2026 23:35,Old City,1.7,Clear,2,2,Scooter,26
+D00725,3/9/2026 10:23,University,3.5,Heavy rain,4,2,Scooter,41
+D00726,3/9/2026 10:31,Tech Park,1.5,Rain,3,2,Scooter,20
+D00727,3/9/2026 11:22,Airport Road,2.1,Rain,2,1,Bicycle,23
+D00728,3/9/2026 12:32,Tech Park,6.1,Clear,3,1,Scooter,32
+D00729,3/9/2026 13:33,Tech Park,3.9,Clear,2,5,Scooter,36
+D00730,3/9/2026 13:35,Old City,1.7,Clear,5,4,Motorbike,23
+D00731,3/9/2026 18:14,Tech Park,5.6,Rain,5,7,Scooter,50
+D00732,3/9/2026 18:36,Riverside,3.2,Clear,4,4,Bicycle,34
+D00733,3/9/2026 19:24,Tech Park,1.8,Heavy rain,4,3,Scooter,17
+D00734,3/9/2026 19:35,Tech Park,3.6,Clear,4,1,Scooter,25
+D00735,3/9/2026 19:44,Riverside,2.9,Rain,4,1,Scooter,31
+D00736,3/9/2026 21:36,Tech Park,5.2,Clear,4,6,Scooter,30
+D00737,3/9/2026 23:34,University,3.8,Rain,2,1,Scooter,29
+D00738,3/10/2026 8:05,University,2.9,Clear,2,5,Bicycle,30
+D00739,3/10/2026 12:37,Old City,2.8,Clear,3,5,Scooter,40
+D00740,3/10/2026 13:15,Tech Park,1.5,Clear,4,1,Bicycle,21
+D00741,3/10/2026 14:19,Tech Park,3.6,Clear,2,3,Scooter,28
+D00742,3/10/2026 15:21,Riverside,4.2,Rain,1,1,Scooter,19
+D00743,3/10/2026 17:25,Riverside,2.8,Clear,3,2,Scooter,29
+D00744,3/10/2026 18:30,Tech Park,2.8,Clear,3,4,Scooter,22
+D00745,3/10/2026 19:51,Airport Road,4.2,Cloudy,3,2,Motorbike,33
+D00746,3/10/2026 20:27,Old City,3,Cloudy,3,2,Motorbike,40
+D00747,3/10/2026 20:52,Tech Park,3.5,Clear,2,4,Scooter,27
+D00748,3/10/2026 21:03,Old City,1.7,Clear,3,3,Scooter,28
+D00749,3/10/2026 21:48,Riverside,2.1,Rain,4,1,Scooter,30
+D00750,3/10/2026 22:51,Airport Road,1.1,Clear,1,2,Motorbike,11
+D00751,3/11/2026 10:59,Airport Road,2.9,Rain,5,2,Scooter,22
+D00752,3/11/2026 11:46,University,2.1,Clear,1,5,Bicycle,25
+D00753,3/11/2026 12:43,Old City,1.9,Cloudy,3,1,Motorbike,21
+D00754,3/11/2026 15:57,University,2.1,Rain,2,2,Bicycle,21
+D00755,3/11/2026 16:56,Airport Road,2.6,Heavy rain,4,5,Bicycle,33
+D00756,3/11/2026 17:44,University,1.4,Cloudy,3,2,Scooter,21
+D00757,3/11/2026 18:21,Riverside,3.1,Cloudy,2,1,Scooter,23
+D00758,3/11/2026 18:51,Old City,2.5,Clear,5,1,Bicycle,29
+D00759,3/11/2026 19:57,University,1.5,Clear,4,6,Bicycle,26
+D00760,3/11/2026 21:09,Airport Road,3.7,Cloudy,3,4,Motorbike,33
+D00761,3/11/2026 21:26,Tech Park,1.5,Rain,3,3,Motorbike,28
+D00762,3/11/2026 21:59,Old City,3.5,Heavy rain,3,2,Scooter,53
+D00763,3/11/2026 22:03,University,7.2,Clear,1,3,Scooter,27
+D00764,3/12/2026 9:44,Riverside,4.2,Cloudy,4,7,Scooter,39
+D00765,3/12/2026 10:51,Old City,0.9,Clear,4,1,Bicycle,26
+D00766,3/12/2026 11:20,Tech Park,2.4,Clear,2,1,Scooter,13
+D00767,3/12/2026 13:28,Old City,1.5,Clear,4,4,Scooter,28
+D00768,3/12/2026 13:51,Old City,3.7,Heavy rain,4,2,Scooter,41
+D00769,3/12/2026 15:55,University,2.6,Clear,1,1,Motorbike,23
+D00770,3/12/2026 18:39,Old City,3.1,Clear,4,4,Scooter,26
+D00771,3/12/2026 18:46,Tech Park,2.4,Cloudy,4,2,Motorbike,19
+D00772,3/12/2026 19:36,Airport Road,4.5,Cloudy,3,3,Scooter,41
+D00773,3/12/2026 21:05,University,2.1,Cloudy,3,7,Scooter,23
+D00774,3/12/2026 21:06,Riverside,3.4,Heavy rain,4,1,Motorbike,26
+D00775,3/12/2026 21:48,Tech Park,5.3,Clear,3,4,Motorbike,44
+D00776,3/13/2026 8:45,University,4.4,Cloudy,3,1,Motorbike,26
+D00777,3/13/2026 9:10,Old City,2.1,Clear,4,4,Scooter,34
+D00778,3/13/2026 11:07,Airport Road,1.5,Cloudy,2,1,Scooter,11
+D00779,3/13/2026 12:00,Riverside,3.4,Clear,5,3,Bicycle,38
+D00780,3/13/2026 12:32,Old City,4.5,Clear,3,1,Scooter,32
+D00781,3/13/2026 12:36,Tech Park,3.2,Clear,2,2,Scooter,24
+D00782,3/13/2026 12:55,Old City,1.2,Clear,5,4,Scooter,9
+D00783,3/13/2026 13:03,University,5.4,Rain,2,2,Motorbike,39
+D00784,3/13/2026 13:31,Airport Road,3.3,Cloudy,2,3,Scooter,29
+D00785,3/13/2026 13:47,Airport Road,2.5,Rain,3,2,Scooter,27
+D00786,3/13/2026 14:24,Tech Park,2.5,Clear,2,1,Bicycle,24
+D00787,3/13/2026 16:55,Riverside,5.1,Cloudy,1,1,Scooter,27
+D00788,3/13/2026 19:12,Old City,8.8,Rain,5,7,Motorbike,85
+D00789,3/13/2026 21:55,Airport Road,1.1,Rain,2,2,Bicycle,22
+D00790,3/14/2026 10:16,Tech Park,2.4,Rain,5,4,Bicycle,36
+D00791,3/14/2026 12:17,Old City,4.1,Cloudy,3,2,Motorbike,33
+D00792,3/14/2026 12:23,Old City,2.8,Clear,4,4,Scooter,29
+D00793,3/14/2026 12:42,Riverside,3.1,Clear,2,2,Bicycle,29
+D00794,3/14/2026 12:48,Riverside,2.7,Clear,3,4,Motorbike,21
+D00795,3/14/2026 13:32,Old City,1.9,Clear,3,2,Scooter,23
+D00796,3/14/2026 13:39,Old City,3.1,Clear,4,1,Motorbike,15
+D00797,3/14/2026 14:58,University,2.6,,1,5,Scooter,26
+D00798,3/14/2026 15:31,Old City,6.4,Clear,2,1,Motorbike,39
+D00799,3/14/2026 16:30,Tech Park,7,Rain,2,2,Scooter,41
+D00800,3/14/2026 16:41,Tech Park,3.3,Clear,3,2,Motorbike,29
+D00801,3/14/2026 17:12,Tech Park,4.6,Rain,3,1,Scooter,36
+D00802,3/14/2026 20:18,University,3.6,Heavy rain,2,1,Scooter,29
+D00803,3/14/2026 21:20,University,5.1,Rain,4,2,Scooter,45
+D00804,3/15/2026 9:13,Airport Road,1.3,Clear,2,1,Scooter,16
+D00805,3/15/2026 10:13,University,2.3,Clear,4,4,Bicycle,27
+D00806,3/15/2026 12:19,Riverside,2.8,Clear,2,8,Scooter,19
+D00807,3/15/2026 12:34,Old City,1.5,Rain,4,2,Bicycle,31
+D00808,3/15/2026 13:01,Tech Park,5.7,Cloudy,3,2,Motorbike,28
+D00809,3/15/2026 13:26,Airport Road,4.1,Clear,3,2,Motorbike,32
+D00810,3/15/2026 15:24,Tech Park,2.5,Rain,2,1,Bicycle,27
+D00811,3/15/2026 15:48,Old City,0.8,Clear,3,2,Motorbike,18
+D00812,3/15/2026 16:11,Tech Park,2.9,Clear,3,2,Scooter,28
+D00813,3/15/2026 16:22,Airport Road,1.7,Clear,2,1,Motorbike,21
+D00814,3/15/2026 19:41,University,3.7,Cloudy,4,1,Motorbike,36
+D00815,3/15/2026 20:12,Old City,2.8,Cloudy,4,2,Motorbike,30
+D00816,3/15/2026 20:18,Riverside,8.5,Rain,1,2,Scooter,44
+D00817,3/15/2026 23:05,Old City,3.9,Clear,3,1,Motorbike,40
+D00818,3/16/2026 11:12,University,3.3,Clear,2,1,Scooter,16
+D00819,3/16/2026 12:17,University,1.3,Rain,3,1,Scooter,21
+D00820,3/16/2026 12:43,University,7.9,Clear,3,7,Scooter,44
+D00821,3/16/2026 13:03,University,6.3,Rain,3,4,Motorbike,42
+D00822,3/16/2026 13:35,Tech Park,3.5,Heavy rain,2,3,Motorbike,36
+D00823,3/16/2026 13:44,Tech Park,6.8,Cloudy,3,2,Scooter,41
+D00824,3/16/2026 15:38,Airport Road,13.6,Clear,3,1,Motorbike,57
+D00825,3/16/2026 17:46,Old City,2.6,Clear,4,1,Motorbike,22
+D00826,3/16/2026 18:11,Old City,4.1,Heavy rain,4,1,Motorbike,51
+D00827,3/16/2026 18:28,University,10.2,Heavy rain,3,2,Scooter,67
+D00828,3/16/2026 18:29,Old City,5,Clear,3,2,Scooter,41
+D00829,3/16/2026 21:26,University,6.2,Cloudy,4,1,Motorbike,36
+D00830,3/16/2026 21:26,Riverside,2.8,Clear,3,2,Bicycle,29
+D00831,3/16/2026 21:54,Airport Road,9.9,Cloudy,,5,Motorbike,58
+D00832,3/16/2026 22:55,Old City,1.8,Clear,3,4,Bicycle,32
+D00833,3/17/2026 12:06,Airport Road,3.3,Cloudy,3,2,Scooter,22
+D00834,3/17/2026 13:04,University,1.4,Rain,3,1,Scooter,21
+D00835,3/17/2026 13:11,Riverside,5.7,Clear,2,2,Scooter,36
+D00836,3/17/2026 13:14,Tech Park,3.4,Clear,3,1,Scooter,29
+D00837,3/17/2026 20:12,Airport Road,4.3,Clear,1,1,Motorbike,24
+D00838,3/17/2026 20:19,University,2.1,Heavy rain,3,3,Scooter,27
+D00839,3/17/2026 20:50,Airport Road,2.2,Rain,3,1,Scooter,11
+D00840,3/17/2026 21:28,Riverside,8.8,Clear,3,1,Motorbike,44
+D00841,3/17/2026 21:35,Old City,2.2,Clear,4,2,Scooter,14
+D00842,3/17/2026 21:39,Old City,4.4,Heavy rain,3,4,Motorbike,75
+D00843,3/17/2026 22:09,Old City,6.6,Clear,2,4,Scooter,42
+D00844,3/17/2026 22:20,Tech Park,1.6,Clear,2,3,Scooter,23
+D00845,3/17/2026 23:08,Old City,7.5,Clear,4,1,Motorbike,53
+D00846,3/18/2026 9:58,Tech Park,10.7,,4,4,Motorbike,54
+D00847,3/18/2026 12:48,Old City,7.8,Heavy rain,3,3,Scooter,41
+D00848,3/18/2026 13:34,Tech Park,1.9,Rain,2,1,Scooter,26
+D00849,3/18/2026 14:17,Old City,4.9,Clear,3,1,Motorbike,34
+D00850,3/18/2026 16:52,Old City,4.3,Rain,3,2,Motorbike,49
+D00851,3/18/2026 16:53,Tech Park,5.7,Clear,1,1,Scooter,28
+D00852,3/18/2026 18:21,Riverside,2.7,Heavy rain,2,3,Bicycle,26
+D00853,3/18/2026 19:17,Tech Park,1.9,Clear,4,1,Motorbike,17
+D00854,3/18/2026 21:17,Old City,1.5,Clear,2,4,Motorbike,20
+D00855,3/18/2026 22:56,Riverside,2.6,Clear,2,4,Scooter,24
+D00856,3/19/2026 9:33,Old City,2,Rain,4,6,Motorbike,47
+D00857,3/19/2026 13:01,Riverside,2.9,Clear,3,5,Scooter,31
+D00858,3/19/2026 13:15,Old City,6,Clear,4,2,Motorbike,57
+D00859,3/19/2026 17:41,Airport Road,3.2,Rain,3,4,Bicycle,32
+D00860,3/19/2026 19:07,University,4.1,Cloudy,2,1,Motorbike,22
+D00861,3/19/2026 19:16,Tech Park,3.8,Clear,5,2,Scooter,30
+D00862,3/19/2026 20:07,Tech Park,2.8,Rain,5,1,Scooter,28
+D00863,3/19/2026 20:28,Riverside,6.8,Cloudy,3,2,Scooter,41
+D00864,3/19/2026 21:49,Tech Park,8.2,Clear,3,5,Scooter,44
+D00865,3/20/2026 13:03,Old City,4.5,Cloudy,3,3,Scooter,30
+D00866,3/20/2026 17:09,Tech Park,4.4,Cloudy,2,3,Scooter,28
+D00867,3/20/2026 18:29,Airport Road,2.5,Clear,4,3,Scooter,34
+D00868,3/20/2026 19:23,Airport Road,4.2,Cloudy,5,3,Scooter,34
+D00869,3/20/2026 20:27,Riverside,4.4,Clear,5,2,Scooter,37
+D00870,3/20/2026 20:59,Tech Park,2,Heavy rain,3,1,Bicycle,36
+D00871,3/20/2026 21:44,University,2.6,Heavy rain,4,3,Bicycle,30
+D00872,3/20/2026 23:06,Tech Park,6.8,Rain,3,1,Motorbike,42
+D00873,3/20/2026 23:09,Riverside,2.7,Clear,2,3,Scooter,29
+D00874,3/21/2026 12:25,Airport Road,0.4,Rain,2,6,Bicycle,15
+D00875,3/21/2026 15:53,Airport Road,2.7,Clear,2,6,Bicycle,27
+D00876,3/21/2026 19:29,Airport Road,5.3,Cloudy,3,3,Scooter,37
+D00877,3/21/2026 20:26,Riverside,4.9,Clear,3,3,Scooter,39
+D00878,3/21/2026 20:41,Tech Park,1.4,Cloudy,4,2,Motorbike,30
+D00879,3/21/2026 20:56,Old City,1,Clear,4,4,Motorbike,27
+D00880,3/21/2026 21:03,Tech Park,6,Cloudy,3,4,Motorbike,51
+D00881,3/22/2026 12:10,Tech Park,3.4,Clear,1,4,Motorbike,27
+D00882,3/22/2026 12:41,University,2.1,Clear,2,1,Scooter,24
+D00883,3/22/2026 13:32,Old City,1.9,Rain,3,1,Scooter,28
+D00884,3/22/2026 13:35,Old City,5.5,Cloudy,3,2,Motorbike,47
+D00885,3/22/2026 14:25,University,1,Clear,2,2,Scooter,18
+D00886,3/22/2026 14:49,Old City,4.2,Rain,2,2,Scooter,37
+D00887,3/22/2026 14:58,Old City,3,Clear,1,1,Scooter,9
+D00888,3/22/2026 17:14,Old City,0.8,Rain,3,1,Scooter,15
+D00889,3/22/2026 17:56,Tech Park,2.9,Clear,3,4,Motorbike,31
+D00890,3/22/2026 18:03,Riverside,5.2,Cloudy,3,5,Scooter,38
+D00891,3/22/2026 19:53,Old City,2.3,Heavy rain,5,2,Scooter,28
+D00892,3/22/2026 19:59,Tech Park,9,Clear,3,1,Motorbike,42
+D00893,3/22/2026 21:36,Riverside,3.3,Clear,4,1,Scooter,32
+D00894,3/22/2026 22:03,Old City,1.4,Heavy rain,3,4,Motorbike,54
+D00895,3/23/2026 12:03,Tech Park,3.4,Rain,3,3,Scooter,36
+D00896,3/23/2026 12:08,Tech Park,3.5,Cloudy,3,8,Scooter,31
+D00897,3/23/2026 12:30,Airport Road,3.8,Clear,2,2,Scooter,21
+D00898,3/23/2026 13:23,Riverside,6.3,Clear,1,2,Motorbike,27
+D00899,3/23/2026 13:46,Old City,2.9,Clear,3,2,Motorbike,27
+D00900,3/23/2026 14:22,Old City,2.3,Cloudy,2,4,Motorbike,29
+D00901,3/23/2026 19:18,Tech Park,0.9,Clear,5,1,Motorbike,11
+D00902,3/23/2026 19:47,Tech Park,1.9,Clear,4,3,Scooter,40
+D00903,3/23/2026 20:07,University,3.1,Rain,4,6,Bicycle,34
+D00904,3/23/2026 20:21,University,7.4,Clear,1,2,Scooter,25
+D00905,3/23/2026 21:21,Airport Road,4.2,Heavy rain,3,4,Scooter,24
+D00906,3/24/2026 9:22,University,1.8,Clear,3,2,Motorbike,21
+D00907,3/24/2026 13:13,Tech Park,6.3,Cloudy,5,1,Scooter,38
+D00908,3/24/2026 14:07,Airport Road,1.8,Clear,1,3,Scooter,17
+D00909,3/24/2026 14:20,Old City,5,Clear,1,3,Motorbike,19
+D00910,3/24/2026 22:01,Tech Park,6.3,Clear,2,4,Motorbike,31
+D00911,3/25/2026 8:21,Tech Park,2.6,Heavy rain,3,3,Motorbike,34
+D00912,3/25/2026 11:29,Old City,1.6,Cloudy,3,1,Bicycle,18
+D00913,3/25/2026 12:21,Airport Road,2.9,Rain,4,2,Motorbike,28
+D00914,3/25/2026 12:39,Riverside,2.5,Clear,4,4,Motorbike,33
+D00915,3/25/2026 14:38,University,8,Cloudy,2,4,Scooter,43
+D00916,3/25/2026 15:04,Airport Road,4.5,Clear,2,2,Motorbike,32
+D00917,3/25/2026 15:04,Riverside,3.4,Clear,2,1,Scooter,27
+D00918,3/25/2026 18:34,Tech Park,7.5,Clear,3,3,Motorbike,46
+D00919,3/25/2026 20:37,Airport Road,3.2,Cloudy,5,2,Motorbike,29
+D00920,3/26/2026 9:32,University,1.8,Heavy rain,4,2,Scooter,28
+D00921,3/26/2026 11:40,Old City,4.9,Heavy rain,4,1,Motorbike,41
+D00922,3/26/2026 11:42,Old City,3.3,Clear,3,4,Bicycle,37
+D00923,3/26/2026 13:43,Riverside,3.1,Clear,4,2,Scooter,31
+D00924,3/26/2026 16:21,University,5,Cloudy,2,3,Scooter,31
+D00925,3/26/2026 18:49,Airport Road,2,Clear,2,2,Motorbike,24
+D00926,3/26/2026 20:14,Tech Park,3.6,Rain,3,1,Motorbike,29
+D00927,3/26/2026 20:43,Airport Road,2.5,Clear,3,2,Scooter,20
+D00928,3/26/2026 22:01,Old City,3.6,Rain,2,2,Scooter,24
+D00929,3/26/2026 22:16,Airport Road,2.1,Rain,2,3,Scooter,16
+D00930,3/27/2026 9:54,University,2.5,Cloudy,4,2,Scooter,28
+D00931,3/27/2026 12:00,University,2.3,Clear,1,4,Bicycle,23
+D00932,3/27/2026 15:36,Airport Road,5.5,Cloudy,2,1,Scooter,26
+D00933,3/27/2026 18:40,Riverside,5.3,Clear,3,6,Motorbike,41
+D00934,3/27/2026 19:12,Tech Park,7.5,Clear,5,4,Scooter,47
+D00935,3/27/2026 21:01,Tech Park,2.2,Heavy rain,2,1,Motorbike,37
+D00936,3/27/2026 21:05,Old City,6.7,Cloudy,4,2,Scooter,61
+D00937,3/27/2026 21:30,University,2.1,Cloudy,3,2,Bicycle,25
+D00938,3/27/2026 22:46,Airport Road,3.9,Clear,4,2,Scooter,29
+D00939,3/28/2026 8:31,Tech Park,3.6,Clear,3,4,Scooter,31
+D00940,3/28/2026 12:10,Riverside,4,Cloudy,2,1,Motorbike,26
+D00941,3/28/2026 13:42,Tech Park,3.6,Clear,3,1,Motorbike,27
+D00942,3/28/2026 14:31,Riverside,7.5,Heavy rain,1,1,Scooter,36
+D00943,3/28/2026 14:56,Old City,2.9,Clear,4,2,Scooter,26
+D00944,3/28/2026 16:26,Old City,5,Heavy rain,3,2,Scooter,47
+D00945,3/28/2026 17:27,University,1.3,Clear,2,1,Bicycle,12
+D00946,3/28/2026 17:32,University,2.2,Rain,4,7,Motorbike,27
+D00947,3/28/2026 17:35,University,2.6,Rain,4,1,Motorbike,29
+D00948,3/28/2026 18:58,Riverside,2.1,Clear,3,4,Scooter,14
+D00949,3/28/2026 19:58,Riverside,3,Cloudy,4,4,Scooter,44
+D00950,3/28/2026 21:17,Riverside,2,Heavy rain,3,3,Scooter,50
+D00951,3/28/2026 21:22,Airport Road,3.9,Clear,3,4,Motorbike,34
+D00952,3/28/2026 21:24,Riverside,1,Clear,3,7,Bicycle,31
+D00953,3/28/2026 22:36,Tech Park,2.8,Clear,2,4,Bicycle,31
+D00954,3/29/2026 8:41,Airport Road,1.2,Heavy rain,2,2,Motorbike,18
+D00955,3/29/2026 10:37,University,2.2,Clear,3,2,Motorbike,21
+D00956,3/29/2026 10:47,Tech Park,2.4,Cloudy,4,2,Scooter,25
+D00957,3/29/2026 12:56,Old City,6.3,Clear,4,2,Motorbike,35
+D00958,3/29/2026 13:24,University,2.8,Rain,3,2,Motorbike,24
+D00959,3/29/2026 13:44,Old City,4.9,Rain,4,2,Motorbike,56
+D00960,3/29/2026 14:15,Airport Road,5.5,Clear,4,6,Motorbike,45
+D00961,3/29/2026 15:41,Old City,2.5,Clear,3,2,Motorbike,24
+D00962,3/29/2026 18:06,Airport Road,0.8,Heavy rain,4,1,Motorbike,17
+D00963,3/29/2026 18:32,University,5.2,Cloudy,2,3,Scooter,32
+D00964,3/29/2026 18:46,Tech Park,3.2,Clear,5,5,Scooter,34
+D00965,3/29/2026 18:59,Riverside,3.8,Rain,3,4,Scooter,41
+D00966,3/29/2026 20:56,University,0.9,Clear,4,3,Scooter,31
+D00967,3/30/2026 10:58,University,1.9,Clear,2,1,Bicycle,19
+D00968,3/30/2026 11:33,Riverside,3.5,Rain,1,2,Scooter,19
+D00969,3/30/2026 11:41,Old City,3,Cloudy,2,2,Motorbike,32
+D00970,3/30/2026 11:41,Tech Park,1.2,Clear,3,1,Scooter,21
+D00971,3/30/2026 12:02,Riverside,3.5,Rain,2,1,Scooter,30
+D00972,3/30/2026 12:06,Riverside,2.7,Cloudy,3,2,Motorbike,20
+D00973,3/30/2026 12:23,Riverside,3,Clear,3,3,Motorbike,13
+D00974,3/30/2026 12:35,Riverside,9.4,Cloudy,4,5,Scooter,52
+D00975,3/30/2026 13:48,Riverside,7.1,Heavy rain,3,2,Scooter,55
+D00976,3/30/2026 14:43,Airport Road,4.7,Heavy rain,3,8,Motorbike,49
+D00977,3/30/2026 18:04,University,5.3,Heavy rain,3,8,Scooter,37
+D00978,3/30/2026 18:27,Old City,2.8,,5,4,Scooter,34
+D00979,3/30/2026 18:30,University,4.2,Cloudy,3,5,Scooter,32
+D00980,3/30/2026 19:15,Airport Road,6.3,Cloudy,3,1,Scooter,36
+D00981,3/30/2026 19:21,University,4.2,Heavy rain,5,8,Motorbike,50
+D00982,3/30/2026 20:14,Tech Park,2.2,Rain,2,5,Motorbike,26
+D00983,3/30/2026 20:41,University,1.9,Heavy rain,3,7,Scooter,28
+D00984,3/30/2026 20:47,University,4.4,Rain,3,1,Motorbike,36
+D00985,3/30/2026 22:26,Tech Park,1.1,Clear,1,2,Motorbike,15
+D00986,3/31/2026 8:45,University,4.8,Cloudy,3,1,Scooter,32
+D00987,3/31/2026 9:15,Riverside,3.9,Rain,4,3,Motorbike,30
+D00988,3/31/2026 9:36,Tech Park,3.6,Clear,3,2,Motorbike,32
+D00989,3/31/2026 11:00,Riverside,2.9,Heavy rain,2,7,Motorbike,34
+D00990,3/31/2026 12:49,University,5.3,Clear,4,1,Scooter,33
+D00991,3/31/2026 13:22,Riverside,3.7,Clear,4,1,Motorbike,37
+D00992,3/31/2026 18:09,Tech Park,1.2,Cloudy,3,2,Scooter,17
+D00993,3/31/2026 18:46,University,1.7,Heavy rain,2,3,Scooter,32
+D00994,3/31/2026 19:19,Tech Park,6,Clear,5,3,Scooter,45
+D00995,3/31/2026 19:25,Airport Road,2.8,Rain,4,2,Bicycle,33
+D00996,3/31/2026 19:25,Tech Park,10.3,Clear,4,2,Scooter,48
+D00997,3/31/2026 19:32,University,5.9,Clear,5,1,Scooter,45
+D00998,3/31/2026 19:55,Old City,4.3,Cloudy,4,2,Motorbike,45
+D00999,3/31/2026 20:29,Tech Park,3.5,Clear,1,4,Scooter,25
+D01000,3/31/2026 21:08,Airport Road,3.4,Cloudy,2,4,Scooter,29
+D01001,3/31/2026 21:21,Old City,4.4,Clear,4,3,Motorbike,34
+D01002,3/31/2026 22:58,University,8.3,Clear,3,1,Scooter,35
+D01003,4/1/2026 8:46,Tech Park,1.6,Rain,2,1,Bicycle,21
+D01004,4/1/2026 12:20,University,1.7,Rain,3,1,Scooter,23
+D01005,4/1/2026 13:03,Tech Park,3.2,Rain,3,7,Scooter,32
+D01006,4/1/2026 13:28,Tech Park,4,Clear,4,4,Motorbike,34
+D01007,4/1/2026 16:32,University,9,,2,4,Motorbike,46
+D01008,4/1/2026 18:01,Airport Road,4.7,Clear,2,3,Motorbike,26
+D01009,4/1/2026 18:22,Tech Park,6.5,Clear,3,3,Motorbike,47
+D01010,4/1/2026 19:54,Riverside,1.1,Clear,5,4,Scooter,17
+D01011,4/1/2026 20:13,Tech Park,3.9,Rain,2,3,Motorbike,33
+D01012,4/1/2026 20:41,Old City,2.2,Rain,4,4,Motorbike,23
+D01013,4/1/2026 21:53,Airport Road,1.9,Cloudy,4,5,Motorbike,26
+D01014,4/1/2026 22:04,Airport Road,2.6,Heavy rain,3,2,Scooter,12
+D01015,4/2/2026 9:11,University,7.2,Cloudy,5,5,Scooter,49
+D01016,4/2/2026 12:32,Old City,1.7,Cloudy,5,3,Motorbike,22
+D01017,4/2/2026 13:20,Airport Road,1.4,Clear,4,6,Motorbike,15
+D01018,4/2/2026 13:37,Tech Park,2.2,Clear,1,7,Motorbike,40
+D01019,4/2/2026 14:33,Airport Road,4.5,Rain,2,3,Scooter,31
+D01020,4/2/2026 15:10,Tech Park,3.5,Clear,1,8,Scooter,28
+D01021,4/2/2026 17:19,Riverside,4.1,Heavy rain,3,2,Scooter,41
+D01022,4/2/2026 18:07,Old City,1.2,Clear,5,1,Bicycle,17
+D01023,4/2/2026 19:10,Airport Road,2.2,Rain,4,1,Scooter,20
+D01024,4/2/2026 19:17,Riverside,5.8,Cloudy,4,1,Scooter,39
+D01025,4/2/2026 19:19,Old City,2.1,Clear,5,6,Scooter,43
+D01026,4/2/2026 20:02,Tech Park,4.3,Cloudy,2,1,Motorbike,22
+D01027,4/2/2026 20:56,Tech Park,2.3,Clear,4,1,Bicycle,29
+D01028,4/2/2026 21:37,Airport Road,5.3,Clear,2,6,Scooter,32
+D01029,4/3/2026 12:26,Tech Park,1.8,Clear,2,4,Motorbike,27
+D01030,4/3/2026 13:08,Old City,5.5,Cloudy,4,4,Scooter,32
+D01031,4/3/2026 13:42,Riverside,7,Clear,3,2,Motorbike,45
+D01032,4/3/2026 14:08,Old City,2.6,Cloudy,3,1,Motorbike,19
+D01033,4/3/2026 14:12,Airport Road,2.9,Clear,1,2,Bicycle,20
+D01034,4/3/2026 14:18,Riverside,2.4,Rain,2,4,Scooter,27
+D01035,4/3/2026 18:11,University,3.6,Rain,2,3,Motorbike,35
+D01036,4/3/2026 19:45,Tech Park,3.3,Clear,5,1,Bicycle,31
+D01037,4/3/2026 20:07,University,1.7,Clear,3,2,Motorbike,17
+D01038,4/3/2026 20:29,Riverside,11.4,Cloudy,3,1,Motorbike,56
+D01039,4/4/2026 9:54,Airport Road,3.2,Cloudy,3,1,Scooter,19
+D01040,4/4/2026 10:19,Old City,1.7,Clear,4,2,Motorbike,17
+D01041,4/4/2026 11:37,University,2.8,Clear,1,2,Scooter,23
+D01042,4/4/2026 11:46,Airport Road,3.3,Clear,1,1,Bicycle,20
+D01043,4/4/2026 12:14,Tech Park,1.7,Clear,2,2,Bicycle,31
+D01044,4/4/2026 12:29,Riverside,1.4,Cloudy,2,1,Scooter,17
+D01045,4/4/2026 12:58,University,2.6,Rain,3,1,Scooter,30
+D01046,4/4/2026 13:15,Tech Park,1.9,Rain,2,2,Scooter,32
+D01047,4/4/2026 13:28,Tech Park,1.4,,1,5,Scooter,20
+D01048,4/4/2026 14:20,University,2.4,Clear,2,2,Scooter,27
+D01049,4/4/2026 14:38,Airport Road,1.5,Clear,1,5,Motorbike,28
+D01050,4/4/2026 16:50,Riverside,2.6,Clear,2,6,Scooter,24
+D01051,4/4/2026 20:05,Riverside,1.9,Clear,2,4,Motorbike,28
+D01052,4/4/2026 20:10,Airport Road,1.9,,3,5,Scooter,38
+D01053,4/4/2026 20:19,Airport Road,2.8,Heavy rain,4,7,Bicycle,35
+D01054,4/4/2026 21:40,Riverside,1.6,Clear,3,4,Scooter,23
+D01055,4/4/2026 22:58,Tech Park,0.7,Rain,3,7,Motorbike,22
+D01056,4/4/2026 23:19,Riverside,2,Clear,3,1,Bicycle,24
+D01057,4/5/2026 8:01,Old City,2.9,Rain,3,4,Motorbike,44
+D01058,4/5/2026 9:44,University,2.2,Clear,4,1,Bicycle,23
+D01059,4/5/2026 10:15,Old City,1.9,Clear,4,1,Scooter,28
+D01060,4/5/2026 10:18,Tech Park,2.9,Clear,3,3,Scooter,21
+D01061,4/5/2026 11:24,Old City,3.8,Cloudy,3,2,Scooter,30
+D01062,4/5/2026 12:19,University,10.2,Rain,1,6,Scooter,49
+D01063,4/5/2026 12:47,Riverside,4,,1,1,Scooter,25
+D01064,4/5/2026 14:02,University,2.4,,2,3,Bicycle,21
+D01065,4/5/2026 16:51,Old City,1.5,Clear,2,1,Scooter,17
+D01066,4/5/2026 17:32,University,2.1,Rain,2,7,Motorbike,24
+D01067,4/5/2026 20:07,Tech Park,7.7,Rain,1,4,Scooter,41
+D01068,4/5/2026 20:45,Riverside,2.8,Cloudy,3,5,Motorbike,31
+D01069,4/5/2026 20:46,Old City,5,Cloudy,3,2,Motorbike,43
+D01070,4/5/2026 21:04,Riverside,1.3,Clear,3,1,Scooter,30
+D01071,4/5/2026 22:30,Old City,2.6,Clear,1,2,Scooter,18
+D01072,4/6/2026 12:10,Airport Road,2.2,Clear,3,5,Scooter,29
+D01073,4/6/2026 12:39,Tech Park,4.3,Cloudy,2,3,Motorbike,31
+D01074,4/6/2026 13:07,Tech Park,7.2,Clear,4,1,Motorbike,42
+D01075,4/6/2026 13:21,Riverside,3.5,Clear,3,1,Motorbike,25
+D01076,4/6/2026 14:39,Riverside,4.7,Rain,2,7,Motorbike,40
+D01077,4/6/2026 14:47,Riverside,6.8,Rain,1,1,Motorbike,34
+D01078,4/6/2026 19:03,Airport Road,3.5,Rain,5,4,Motorbike,41
+D01079,4/6/2026 19:13,Riverside,2.7,Clear,4,3,Motorbike,21
+D01080,4/6/2026 20:47,Tech Park,5.2,Clear,3,4,Scooter,34
+D01081,4/6/2026 21:46,Airport Road,3.8,Heavy rain,4,1,Scooter,9
+D01082,4/6/2026 21:48,Old City,2.9,Clear,4,4,Scooter,39
+D01083,4/6/2026 23:44,Tech Park,1.8,Clear,2,4,Scooter,23
+D01084,4/7/2026 9:43,Old City,3.1,Clear,4,4,Motorbike,29
+D01085,4/7/2026 10:10,University,1.1,Clear,3,3,Scooter,17
+D01086,4/7/2026 12:01,University,6,Clear,2,2,Motorbike,31
+D01087,4/7/2026 12:23,Airport Road,4.9,Clear,2,2,Motorbike,23
+D01088,4/7/2026 13:09,University,3,Clear,3,1,Bicycle,23
+D01089,4/7/2026 13:13,Tech Park,3,Clear,4,2,Motorbike,32
+D01090,4/7/2026 13:37,University,5.9,Clear,4,1,Scooter,32
+D01091,4/7/2026 17:01,Tech Park,3.3,Rain,4,2,Motorbike,19
+D01092,4/7/2026 17:44,Old City,2.9,Heavy rain,4,1,Motorbike,12
+D01093,4/7/2026 20:32,Tech Park,4.9,Clear,3,2,Scooter,38
+D01094,4/7/2026 20:37,Riverside,3.2,Cloudy,4,5,Motorbike,35
+D01095,4/7/2026 20:51,University,2,Rain,3,1,Motorbike,17
+D01096,4/7/2026 20:57,Airport Road,2.2,Clear,3,1,Bicycle,21
+D01097,4/7/2026 20:59,Tech Park,1.4,Rain,4,3,Bicycle,28
+D01098,4/7/2026 21:00,Old City,2.3,Clear,3,3,Scooter,31
+D01099,4/7/2026 22:54,Old City,3.4,Clear,3,1,Scooter,35
+D01100,4/8/2026 8:15,Riverside,3.5,Heavy rain,3,4,Motorbike,24
+D01101,4/8/2026 12:10,Tech Park,2.6,Clear,3,8,Scooter,29
+D01102,4/8/2026 14:00,Tech Park,1.8,Cloudy,1,6,Motorbike,27
+D01103,4/8/2026 14:14,Old City,9.6,Rain,3,2,Motorbike,70
+D01104,4/8/2026 18:14,Riverside,3.7,Heavy rain,4,7,Motorbike,43
+D01105,4/8/2026 19:19,Old City,4.4,Rain,3,2,Scooter,45
+D01106,4/8/2026 19:44,Tech Park,2.8,Clear,3,2,Scooter,27
+D01107,4/8/2026 22:03,Tech Park,5.6,Cloudy,2,3,Scooter,31
+D01108,4/8/2026 22:57,Tech Park,2.9,Clear,1,2,Motorbike,15
+D01109,4/9/2026 8:04,Tech Park,2.7,Cloudy,3,4,Bicycle,30
+D01110,4/9/2026 8:31,Tech Park,7.9,Cloudy,2,2,Motorbike,39
+D01111,4/9/2026 10:17,Tech Park,5.5,Clear,4,2,Motorbike,39
+D01112,4/9/2026 11:42,Airport Road,9.2,Rain,2,1,Scooter,41
+D01113,4/9/2026 12:38,Old City,3.7,,3,1,Scooter,31
+D01114,4/9/2026 13:03,Old City,7.4,Clear,2,2,Scooter,32
+D01115,4/9/2026 14:11,Airport Road,4.9,Clear,1,1,Scooter,19
+D01116,4/9/2026 14:17,Airport Road,3.1,Clear,1,1,Bicycle,27
+D01117,4/9/2026 15:04,Tech Park,4.5,Clear,1,2,Scooter,25
+D01118,4/9/2026 17:50,Tech Park,2.2,Cloudy,3,2,Bicycle,24
+D01119,4/9/2026 18:40,Riverside,4.4,Clear,4,1,Motorbike,41
+D01120,4/9/2026 20:47,Old City,4.4,Clear,3,5,Scooter,41
+D01121,4/9/2026 20:59,Airport Road,2.4,Clear,3,1,Scooter,16
+D01122,4/9/2026 21:26,Riverside,4.7,Clear,4,2,Scooter,35
+D01123,4/9/2026 21:40,Riverside,2.1,Cloudy,1,2,Scooter,21
+D01124,4/10/2026 10:50,Riverside,2.5,Heavy rain,3,3,Motorbike,25
+D01125,4/10/2026 12:17,Tech Park,6.1,Cloudy,2,1,Motorbike,29
+D01126,4/10/2026 12:17,University,4.6,,3,1,Scooter,32
+D01127,4/10/2026 12:58,Riverside,5.4,Rain,1,1,Scooter,16
+D01128,4/10/2026 13:12,Tech Park,7.3,Clear,2,1,Scooter,37
+D01129,4/10/2026 13:26,Old City,2,Clear,3,4,Motorbike,43
+D01130,4/10/2026 13:39,Riverside,2.1,Heavy rain,4,3,Scooter,40
+D01131,4/10/2026 13:52,Airport Road,5.2,Cloudy,3,2,Scooter,26
+D01132,4/10/2026 15:24,Airport Road,1.5,Clear,1,1,Scooter,25
+D01133,4/10/2026 17:06,Tech Park,5.4,Clear,4,2,Motorbike,32
+D01134,4/10/2026 18:16,Riverside,1.8,Clear,3,7,Motorbike,30
+D01135,4/10/2026 18:33,University,3.7,Clear,2,2,Motorbike,28
+D01136,4/10/2026 19:09,Old City,2.2,Rain,5,1,Scooter,33
+D01137,4/10/2026 20:26,Riverside,5.3,Clear,3,3,Motorbike,28
+D01138,4/10/2026 20:57,Tech Park,2,Clear,1,1,Motorbike,17
+D01139,4/10/2026 21:35,Old City,0.7,,3,1,Motorbike,11
+D01140,4/10/2026 23:19,Tech Park,3.8,Clear,1,2,Scooter,33
+D01141,4/10/2026 23:57,University,7.5,Cloudy,1,4,Motorbike,37
+D01142,4/11/2026 10:45,University,7.3,Clear,4,3,Motorbike,45
+D01143,4/11/2026 13:46,Tech Park,3.1,Cloudy,3,3,Bicycle,29
+D01144,4/11/2026 13:57,Tech Park,4,Rain,2,3,Motorbike,35
+D01145,4/11/2026 14:11,Airport Road,4.7,Clear,2,5,Motorbike,31
+D01146,4/11/2026 14:42,Tech Park,2,Clear,1,2,Scooter,22
+D01147,4/11/2026 18:42,Airport Road,6.8,Clear,4,5,Motorbike,45
+D01148,4/11/2026 19:45,Airport Road,3.1,Clear,3,6,Bicycle,35
+D01149,4/11/2026 20:56,Riverside,6.4,Heavy rain,2,1,Motorbike,48
+D01150,4/11/2026 22:47,Old City,4.7,Clear,2,1,Motorbike,33
+D01151,4/11/2026 23:13,Tech Park,2,Cloudy,2,2,Scooter,23
+D01152,4/12/2026 9:36,Riverside,0.7,Rain,3,4,Scooter,22
+D01153,4/12/2026 11:00,Tech Park,2.7,Clear,3,4,Scooter,24
+D01154,4/12/2026 12:13,Old City,4.4,Cloudy,5,4,Motorbike,29
+D01155,4/12/2026 14:20,Riverside,3.6,Clear,2,2,Motorbike,30
+D01156,4/12/2026 14:34,Airport Road,1.1,Clear,2,2,Scooter,18
+D01157,4/12/2026 19:21,University,4,Clear,4,1,Scooter,32
+D01158,4/12/2026 19:38,Old City,3.8,Clear,5,1,Scooter,56
+D01159,4/12/2026 21:06,Airport Road,7.1,Clear,2,3,Scooter,40
+D01160,4/12/2026 21:59,University,3.2,Cloudy,1,3,Motorbike,27
+D01161,4/12/2026 22:57,Airport Road,1.7,Rain,2,7,Motorbike,29
+D01162,4/12/2026 23:16,Airport Road,3.4,,1,1,Motorbike,13
+D01163,4/12/2026 23:41,Tech Park,1.3,Cloudy,1,3,Motorbike,19
+D01164,4/13/2026 10:54,Tech Park,5.2,Cloudy,4,3,Scooter,40
+D01165,4/13/2026 10:57,Riverside,1.4,Clear,3,1,Motorbike,20
+D01166,4/13/2026 18:01,Airport Road,2.2,Clear,2,1,Scooter,24
+D01167,4/13/2026 19:54,Old City,3.3,Clear,4,2,Bicycle,28
+D01168,4/13/2026 20:02,Airport Road,10.3,Clear,4,1,Scooter,52
+D01169,4/13/2026 20:04,Tech Park,2.6,Clear,2,1,Scooter,21
+D01170,4/13/2026 20:35,University,13.6,Clear,2,7,Motorbike,60
+D01171,4/13/2026 20:40,Tech Park,2.1,Clear,2,2,Motorbike,21
+D01172,4/13/2026 23:08,Tech Park,4.5,Clear,1,2,Scooter,31
+D01173,4/14/2026 10:24,Airport Road,4.9,Clear,3,7,Motorbike,33
+D01174,4/14/2026 13:28,University,5.4,Clear,4,4,Motorbike,30
+D01175,4/14/2026 14:40,Airport Road,4,Cloudy,2,3,Scooter,28
+D01176,4/14/2026 15:33,Airport Road,2,Cloudy,1,1,Motorbike,16
+D01177,4/14/2026 16:25,Tech Park,1.9,Clear,2,3,Motorbike,20
+D01178,4/14/2026 19:02,University,1.2,Cloudy,5,8,Scooter,26
+D01179,4/14/2026 19:08,Airport Road,4.1,Rain,5,2,Motorbike,34
+D01180,4/14/2026 19:46,University,2.7,Clear,4,3,Scooter,26
+D01181,4/14/2026 19:53,Old City,2.9,Cloudy,5,2,Motorbike,30
+D01182,4/14/2026 20:17,Airport Road,5.3,Clear,1,2,Scooter,31
+D01183,4/14/2026 20:37,Tech Park,5.8,Cloudy,3,2,Scooter,27
+D01184,4/14/2026 23:28,Old City,3.6,Clear,,1,Scooter,37
+D01185,4/15/2026 13:56,Airport Road,4.9,Clear,1,2,Scooter,17
+D01186,4/15/2026 18:02,Airport Road,5.1,Clear,3,6,Motorbike,32
+D01187,4/15/2026 18:17,University,5.2,Clear,1,1,Scooter,19
+D01188,4/15/2026 19:07,Tech Park,6.3,Clear,5,5,Scooter,45
+D01189,4/15/2026 19:44,Tech Park,4.2,Clear,4,3,Scooter,28
+D01190,4/15/2026 20:13,Old City,1.9,Cloudy,3,1,Motorbike,18
+D01191,4/16/2026 13:03,Riverside,3.6,Rain,3,3,Scooter,31
+D01192,4/16/2026 17:04,Riverside,9.4,Rain,3,1,Motorbike,52
+D01193,4/16/2026 17:53,Airport Road,4.4,Cloudy,4,2,Scooter,28
+D01194,4/16/2026 19:34,Tech Park,3.1,Clear,4,2,Motorbike,27
+D01195,4/16/2026 20:33,University,4.1,Rain,2,2,Scooter,24
+D01196,4/16/2026 21:14,Riverside,1.8,Cloudy,3,5,Bicycle,24
+D01197,4/16/2026 21:27,University,3.7,Cloudy,1,1,Motorbike,24
+D01198,4/17/2026 11:27,University,11.9,Clear,2,4,Motorbike,54
+D01199,4/17/2026 11:50,Tech Park,4,Clear,1,3,Scooter,24
+D01200,4/17/2026 12:02,Airport Road,4.7,Clear,2,5,Scooter,31
+D01201,4/17/2026 13:02,Airport Road,3.3,Cloudy,4,1,Motorbike,23
+D01202,4/17/2026 13:50,Airport Road,2.3,Rain,2,5,Scooter,27
+D01203,4/17/2026 14:37,Tech Park,9.5,Clear,2,4,Scooter,53
+D01204,4/17/2026 18:26,Old City,4.1,Rain,5,3,Scooter,39
+D01205,4/17/2026 19:44,Tech Park,4.5,Heavy rain,5,5,Motorbike,52
+D01206,4/17/2026 21:14,Riverside,5.4,Cloudy,3,6,Motorbike,39
+D01207,4/18/2026 9:28,Riverside,3.4,Clear,4,1,Motorbike,34
+D01208,4/18/2026 13:25,Riverside,3.9,Clear,1,3,Motorbike,20
+D01209,4/18/2026 13:25,Airport Road,1.4,Clear,2,1,Motorbike,16
+D01210,4/18/2026 13:26,Riverside,5,Clear,4,5,Scooter,42
+D01211,4/18/2026 13:50,Old City,1.1,Cloudy,3,5,Scooter,21
+D01212,4/18/2026 13:51,University,1.6,Heavy rain,2,3,Motorbike,22
+D01213,4/18/2026 14:40,Riverside,3.4,Clear,3,2,Bicycle,27
+D01214,4/18/2026 14:51,Old City,4.9,Clear,2,5,Scooter,34
+D01215,4/18/2026 14:55,Airport Road,3.9,Clear,2,3,Scooter,28
+D01216,4/18/2026 17:00,Tech Park,4,Cloudy,3,1,Scooter,28
+D01217,4/18/2026 17:01,Riverside,6.2,Clear,3,6,Motorbike,42
+D01218,4/18/2026 18:34,Airport Road,2.3,Rain,2,4,Motorbike,22
+D01219,4/18/2026 20:04,Riverside,2.6,Heavy rain,4,6,Motorbike,35
+D01220,4/18/2026 20:10,Tech Park,3,Cloudy,2,1,Motorbike,18
+D01221,4/18/2026 20:49,Old City,6,Rain,4,1,Scooter,48
+D01222,4/18/2026 22:37,Riverside,2.8,Clear,1,3,Motorbike,27
+D01223,4/18/2026 22:38,Old City,11.4,Cloudy,1,7,Scooter,66
+D01224,4/18/2026 23:21,Riverside,3.4,Cloudy,2,3,Scooter,30
+D01225,4/19/2026 9:27,Riverside,6.2,Rain,3,2,Scooter,43
+D01226,4/19/2026 9:28,Tech Park,2.9,Clear,3,5,Scooter,31
+D01227,4/19/2026 12:15,Airport Road,4.9,Rain,3,7,Motorbike,49
+D01228,4/19/2026 12:46,University,9.3,Clear,2,4,Motorbike,41
+D01229,4/19/2026 13:02,Old City,2.7,Clear,2,2,Scooter,18
+D01230,4/19/2026 14:19,Tech Park,1.2,Cloudy,3,3,Motorbike,14
+D01231,4/19/2026 18:58,Airport Road,14,Clear,3,2,Scooter,66
+D01232,4/19/2026 19:38,Tech Park,5.5,Clear,4,1,Motorbike,38
+D01233,4/19/2026 19:42,Riverside,8.4,Heavy rain,4,2,Scooter,54
+D01234,4/19/2026 20:07,Old City,1.8,Cloudy,4,6,Motorbike,36
+D01235,4/19/2026 21:49,Old City,2.7,Clear,3,3,Motorbike,57
+D01236,4/19/2026 21:58,Tech Park,3.9,Clear,2,7,Motorbike,39
+D01237,4/19/2026 22:58,Old City,1.1,Clear,2,6,Scooter,26
+D01238,4/19/2026 23:18,Riverside,3,Clear,4,4,Scooter,32
+D01239,4/20/2026 9:40,Tech Park,1.8,Clear,3,2,Bicycle,26
+D01240,4/20/2026 12:11,Old City,5.3,Heavy rain,3,1,Scooter,62
+D01241,4/20/2026 12:50,Airport Road,5.8,Rain,3,1,Motorbike,37
+D01242,4/20/2026 12:50,Old City,7.4,Clear,3,4,Motorbike,53
+D01243,4/20/2026 12:58,Old City,4.5,Heavy rain,4,5,Scooter,47
+D01244,4/20/2026 13:12,University,1.6,Cloudy,3,4,Scooter,31
+D01245,4/20/2026 19:11,Airport Road,5.2,Clear,4,1,Motorbike,29
+D01246,4/20/2026 19:31,Old City,5.9,Clear,4,4,Motorbike,56
+D01247,4/20/2026 19:32,Airport Road,5.1,Clear,3,4,Scooter,25
+D01248,4/20/2026 19:38,Old City,3.1,Cloudy,5,3,Motorbike,41
+D01249,4/20/2026 19:54,University,1.2,Clear,4,4,Motorbike,24
+D01250,4/20/2026 21:05,University,3.4,Rain,3,2,Bicycle,35
+D01251,4/20/2026 21:49,Old City,4.3,Clear,4,2,Motorbike,38
+D01252,4/21/2026 12:25,Riverside,1.8,Clear,3,2,Scooter,19
+D01253,4/21/2026 18:56,Tech Park,5.4,Clear,4,4,Motorbike,32
+D01254,4/21/2026 19:24,Old City,2.4,Clear,5,2,Bicycle,35
+D01255,4/21/2026 20:52,Old City,9.1,Clear,4,1,Scooter,56
+D01256,4/22/2026 11:35,Airport Road,4.3,Clear,2,4,Motorbike,28
+D01257,4/22/2026 12:01,Riverside,7.5,Clear,5,2,Motorbike,51
+D01258,4/22/2026 12:08,University,3.1,Clear,3,1,Motorbike,23
+D01259,4/22/2026 13:22,Old City,4.4,Cloudy,4,3,Scooter,41
+D01260,4/22/2026 15:19,Tech Park,3.6,Rain,2,1,Scooter,26
+D01261,4/22/2026 17:49,Tech Park,2.7,Rain,4,1,Scooter,27
+D01262,4/22/2026 17:56,Old City,3.2,Clear,2,7,Motorbike,23
+D01263,4/22/2026 19:40,University,2.2,Cloudy,3,6,Scooter,33
+D01264,4/22/2026 20:48,Airport Road,1.5,Clear,4,1,Scooter,25
+D01265,4/22/2026 21:57,Tech Park,5.1,Rain,3,2,Motorbike,40
+D01266,4/22/2026 22:41,Airport Road,3.5,Clear,1,1,Scooter,26
+D01267,4/22/2026 22:58,Riverside,4.5,Heavy rain,2,6,Motorbike,38
+D01268,4/23/2026 11:03,Riverside,2.5,Rain,1,1,Scooter,23
+D01269,4/23/2026 13:33,Tech Park,3.2,Rain,5,3,Bicycle,32
+D01270,4/23/2026 14:12,Old City,4.6,Rain,2,1,Scooter,43
+D01271,4/23/2026 17:26,Riverside,14,Rain,3,6,Motorbike,76
+D01272,4/23/2026 18:03,Riverside,3.9,Cloudy,3,3,Scooter,32
+D01273,4/23/2026 19:21,Old City,2.9,Clear,4,1,Motorbike,17
+D01274,4/23/2026 21:52,Airport Road,3.5,Rain,3,4,Motorbike,29
+D01275,4/23/2026 22:17,Tech Park,9.7,Clear,1,1,Motorbike,38
+D01276,4/23/2026 22:32,Tech Park,3.4,Rain,1,3,Scooter,28
+D01277,4/23/2026 22:48,Tech Park,2.9,Cloudy,3,1,Scooter,26
+D01278,4/24/2026 12:18,Old City,2.8,Clear,4,5,Scooter,21
+D01279,4/24/2026 12:22,Tech Park,1.7,Heavy rain,3,1,Bicycle,29
+D01280,4/24/2026 12:48,Airport Road,2.6,Cloudy,3,8,Motorbike,25
+D01281,4/24/2026 12:51,Tech Park,1.9,Clear,4,3,Scooter,29
+D01282,4/24/2026 13:52,Tech Park,2.3,Rain,3,1,Bicycle,26
+D01283,4/24/2026 14:07,Old City,4.3,Clear,1,4,Scooter,39
+D01284,4/24/2026 17:17,University,3.5,Rain,4,3,Scooter,40
+D01285,4/24/2026 19:25,Riverside,3.2,Rain,5,1,Scooter,30
+D01286,4/24/2026 20:07,University,3.4,Clear,3,2,Motorbike,22
+D01287,4/24/2026 20:38,Riverside,4.9,Heavy rain,3,5,Motorbike,46
+D01288,4/24/2026 21:38,Tech Park,2.6,Clear,2,1,Bicycle,21
+D01289,4/24/2026 22:22,Airport Road,3.7,Clear,2,3,Motorbike,24
+D01290,4/25/2026 8:32,University,1.5,Cloudy,2,1,Bicycle,21
+D01291,4/25/2026 9:07,Old City,3.4,Clear,4,5,Scooter,32
+D01292,4/25/2026 9:29,Old City,5.4,Clear,4,1,Scooter,39
+D01293,4/25/2026 9:49,Riverside,1.6,Cloudy,3,3,Motorbike,30
+D01294,4/25/2026 10:50,Airport Road,4.4,Cloudy,4,2,Motorbike,34
+D01295,4/25/2026 10:52,Old City,4,Cloudy,4,3,Motorbike,42
+D01296,4/25/2026 12:41,University,6.8,Heavy rain,3,3,Motorbike,43
+D01297,4/25/2026 12:56,University,2.9,,2,2,Motorbike,29
+D01298,4/25/2026 17:49,Riverside,1.7,Rain,3,4,Motorbike,30
+D01299,4/25/2026 18:25,Riverside,3.1,Heavy rain,4,1,Scooter,44
+D01300,4/25/2026 20:25,University,2.7,Clear,3,2,Bicycle,35
+D01301,4/25/2026 20:46,Tech Park,1.8,Clear,3,2,Bicycle,26
+D01302,4/25/2026 20:52,Old City,3.8,Clear,4,1,Motorbike,41
+D01303,4/25/2026 22:00,University,3.4,Clear,3,1,Scooter,24
+D01304,4/26/2026 8:35,Old City,5.1,Clear,3,4,Motorbike,38
+D01305,4/26/2026 10:52,Riverside,3.8,Rain,2,2,Scooter,32
+D01306,4/26/2026 12:04,Old City,2.8,Clear,4,2,Motorbike,34
+D01307,4/26/2026 12:47,Riverside,3,Clear,2,4,Motorbike,33
+D01308,4/26/2026 13:40,Old City,1.2,Rain,3,1,Motorbike,29
+D01309,4/26/2026 18:12,Old City,3.3,Clear,5,1,Motorbike,29
+D01310,4/26/2026 18:34,Riverside,3.4,Clear,3,1,Scooter,27
+D01311,4/26/2026 20:11,Airport Road,4.4,Clear,4,3,Scooter,43
+D01312,4/26/2026 20:12,Airport Road,2.3,Clear,2,1,Motorbike,26
+D01313,4/26/2026 21:57,University,2.6,Cloudy,3,3,Scooter,26
+D01314,4/26/2026 22:16,University,13.5,Rain,2,1,Scooter,58
+D01315,4/26/2026 22:19,Airport Road,2.9,Clear,2,4,Motorbike,25
+D01316,4/27/2026 9:39,University,5.2,Clear,3,4,Scooter,29
+D01317,4/27/2026 12:57,Old City,2.7,Cloudy,4,3,Bicycle,28
+D01318,4/27/2026 13:32,University,3.7,Heavy rain,2,1,Motorbike,41
+D01319,4/27/2026 13:38,Tech Park,2,Clear,1,1,Bicycle,26
+D01320,4/27/2026 14:25,Riverside,4.7,Cloudy,1,2,Motorbike,31
+D01321,4/27/2026 18:10,University,6.5,Clear,,2,Motorbike,41
+D01322,4/27/2026 19:09,Airport Road,1.7,Cloudy,3,3,Bicycle,23
+D01323,4/27/2026 20:27,Airport Road,2,Heavy rain,5,6,Scooter,29
+D01324,4/27/2026 21:09,Tech Park,0.8,Clear,3,2,Bicycle,20
+D01325,4/27/2026 21:23,University,4.1,Rain,1,1,Scooter,23
+D01326,4/27/2026 21:31,Airport Road,1.8,Clear,2,1,Motorbike,17
+D01327,4/28/2026 14:16,Tech Park,4.6,Clear,3,1,Scooter,33
+D01328,4/28/2026 16:04,University,2.1,Clear,2,3,Scooter,23
+D01329,4/28/2026 16:24,Riverside,6.5,Rain,1,1,Motorbike,34
+D01330,4/28/2026 20:07,University,2.4,Clear,3,1,Bicycle,25
+D01331,4/28/2026 20:21,Old City,5.6,Rain,4,3,Motorbike,54
+D01332,4/28/2026 21:51,Airport Road,4.3,Clear,4,1,Scooter,26
+D01333,4/28/2026 22:57,Tech Park,5,Clear,3,2,Motorbike,29
+D01334,4/29/2026 9:28,Tech Park,3.4,Clear,3,3,Scooter,26
+D01335,4/29/2026 9:33,Riverside,10.3,Heavy rain,4,6,Scooter,74
+D01336,4/29/2026 12:10,Airport Road,2.1,Heavy rain,3,3,Scooter,25
+D01337,4/29/2026 12:27,Tech Park,1.8,Clear,4,3,Motorbike,23
+D01338,4/29/2026 12:42,Tech Park,3.3,Clear,4,2,Scooter,34
+D01339,4/29/2026 16:28,Old City,3.4,Cloudy,2,2,Motorbike,28
+D01340,4/29/2026 18:25,Old City,2.7,Clear,4,5,Scooter,28
+D01341,4/29/2026 19:00,Airport Road,1.8,Clear,5,4,Scooter,24
+D01342,4/29/2026 19:10,Riverside,14,Clear,4,1,Scooter,73
+D01343,4/29/2026 19:27,Airport Road,1.4,Cloudy,4,1,Scooter,23
+D01344,4/29/2026 20:13,Tech Park,6.7,Cloudy,4,3,Scooter,41
+D01345,4/29/2026 22:24,Tech Park,2.7,Clear,3,6,Motorbike,26
+D01346,4/29/2026 22:53,Riverside,2.3,Cloudy,2,3,Scooter,16
+D01347,4/29/2026 22:58,Airport Road,4.2,Clear,2,4,Scooter,25
+D01348,4/30/2026 13:27,Riverside,3.1,Clear,2,1,Bicycle,20
+D01349,4/30/2026 17:16,Riverside,3.4,Clear,5,2,Motorbike,32
+D01350,4/30/2026 20:50,Old City,7.7,Cloudy,2,2,Scooter,47
+D01351,4/30/2026 21:40,Old City,0.7,Clear,,1,Scooter,13
+D01352,4/30/2026 21:50,Riverside,3.2,Clear,2,1,Scooter,20
+D01353,4/30/2026 21:51,Airport Road,5,Cloudy,2,7,Motorbike,47
+D01354,4/30/2026 22:58,Riverside,4.8,Rain,4,2,Scooter,36
+D01355,5/1/2026 11:01,Old City,3.4,Clear,4,6,Bicycle,39
+D01356,5/1/2026 11:08,Tech Park,3.9,Rain,4,1,Scooter,27
+D01357,5/1/2026 12:01,Old City,7.7,Cloudy,4,5,Motorbike,63
+D01358,5/1/2026 12:14,Old City,7.3,Clear,3,2,Scooter,57
+D01359,5/1/2026 15:28,Tech Park,4,Heavy rain,,1,Scooter,39
+D01360,5/1/2026 15:38,University,4.4,Clear,3,4,Motorbike,30
+D01361,5/1/2026 17:58,Tech Park,5.7,Cloudy,3,2,Scooter,34
+D01362,5/1/2026 18:48,University,2.4,Clear,4,2,Motorbike,16
+D01363,5/1/2026 21:42,University,2.2,Cloudy,2,1,Bicycle,22
+D01364,5/1/2026 23:00,Tech Park,2.5,Clear,1,7,Scooter,24
+D01365,5/2/2026 11:21,Riverside,4.5,Clear,3,3,Motorbike,31
+D01366,5/2/2026 12:03,Riverside,3.1,Rain,2,2,Bicycle,31
+D01367,5/2/2026 12:31,Riverside,1.5,Cloudy,2,3,Bicycle,25
+D01368,5/2/2026 12:59,Airport Road,3.9,Heavy rain,3,3,Motorbike,26
+D01369,5/2/2026 13:06,Tech Park,2.4,Heavy rain,4,6,Motorbike,25
+D01370,5/2/2026 16:31,Old City,1.4,Cloudy,2,2,Scooter,25
+D01371,5/2/2026 17:32,Tech Park,1.4,,4,4,Motorbike,32
+D01372,5/2/2026 17:45,Old City,2.9,Clear,3,1,Bicycle,30
+D01373,5/2/2026 19:51,University,1.9,Clear,3,2,Motorbike,24
+D01374,5/2/2026 20:46,Riverside,2,Clear,1,2,Scooter,21
+D01375,5/2/2026 20:49,Airport Road,2.8,Heavy rain,1,3,Bicycle,27
+D01376,5/2/2026 21:02,Tech Park,8,Cloudy,,1,Scooter,37
+D01377,5/2/2026 21:06,University,1.8,Clear,2,1,Motorbike,23
+D01378,5/2/2026 21:46,Tech Park,1,Clear,3,1,Bicycle,21
+D01379,5/2/2026 22:28,Riverside,1.5,,2,2,Motorbike,28
+D01380,5/2/2026 22:45,Riverside,5.1,Clear,1,1,Motorbike,32
+D01381,5/2/2026 22:45,Old City,2.9,Cloudy,3,2,Motorbike,27
+D01382,5/3/2026 9:44,University,5.2,Clear,3,4,Motorbike,31
+D01383,5/3/2026 11:30,Old City,3.4,Cloudy,2,1,Bicycle,29
+D01384,5/3/2026 12:05,University,1.2,Rain,2,1,Bicycle,16
+D01385,5/3/2026 12:47,University,6.2,Cloudy,3,4,Scooter,38
+D01386,5/3/2026 13:01,Old City,3.3,Clear,4,3,Scooter,38
+D01387,5/3/2026 13:55,University,2.3,Heavy rain,2,1,Bicycle,19
+D01388,5/3/2026 19:02,Old City,13.6,Rain,5,1,Scooter,108
+D01389,5/3/2026 19:06,University,3.8,Cloudy,4,3,Scooter,40
+D01390,5/3/2026 21:44,University,4.7,Clear,3,6,Scooter,42
+D01391,5/3/2026 22:48,Tech Park,1.7,Clear,1,1,Scooter,15
+D01392,5/3/2026 23:02,Riverside,4.8,Rain,2,3,Scooter,40
+D01393,5/4/2026 8:53,Old City,2.2,Clear,3,2,Motorbike,25
+D01394,5/4/2026 9:14,Airport Road,5.3,Clear,4,4,Scooter,37
+D01395,5/4/2026 9:27,Tech Park,2,Cloudy,3,4,Bicycle,21
+D01396,5/4/2026 11:07,Old City,3.2,Clear,3,1,Motorbike,23
+D01397,5/4/2026 11:15,Airport Road,3.2,Clear,2,3,Motorbike,18
+D01398,5/4/2026 19:02,Riverside,1.4,Cloudy,3,2,Motorbike,25
+D01399,5/4/2026 20:18,Riverside,3,Clear,3,2,Motorbike,23
+D01400,5/4/2026 20:28,Old City,6.9,Clear,3,1,Scooter,39
+D01401,5/4/2026 21:05,University,8.4,Clear,3,5,Scooter,41
+D01402,5/5/2026 9:47,Riverside,5.5,Clear,1,1,Scooter,41
+D01403,5/5/2026 13:09,Tech Park,2.4,Clear,3,3,Motorbike,22
+D01404,5/5/2026 13:50,University,3.6,Heavy rain,3,7,Scooter,45
+D01405,5/5/2026 13:50,University,3.2,Cloudy,2,1,Motorbike,32
+D01406,5/5/2026 17:04,Tech Park,2,Heavy rain,4,2,Motorbike,33
+D01407,5/5/2026 18:19,Tech Park,3.2,Rain,5,4,Bicycle,34
+D01408,5/5/2026 20:01,Airport Road,2.6,Clear,3,3,Motorbike,28
+D01409,5/5/2026 23:56,Old City,4,Clear,3,2,Scooter,35
+D01410,5/6/2026 9:37,Riverside,4.6,Clear,3,2,Scooter,26
+D01411,5/6/2026 11:39,Tech Park,3.6,Clear,1,1,Scooter,25
+D01412,5/6/2026 14:31,University,3.4,Rain,2,4,Scooter,32
+D01413,5/6/2026 16:13,Tech Park,2.4,Cloudy,2,5,Motorbike,28
+D01414,5/6/2026 16:21,Airport Road,14,Cloudy,3,2,Motorbike,61
+D01415,5/6/2026 16:35,University,4.9,Rain,1,3,Scooter,36
+D01416,5/6/2026 20:39,Airport Road,4.4,Clear,3,3,Scooter,34
+D01417,5/6/2026 21:58,University,4.5,Clear,2,2,Scooter,31
+D01418,5/7/2026 12:30,Old City,7.1,,3,1,Motorbike,47
+D01419,5/7/2026 13:27,Tech Park,5,Rain,3,2,Motorbike,23
+D01420,5/7/2026 13:34,Old City,3.2,Rain,4,7,Scooter,34
+D01421,5/7/2026 13:49,Old City,4,Clear,3,4,Scooter,20
+D01422,5/7/2026 14:08,Riverside,2.7,Rain,1,2,Motorbike,25
+D01423,5/7/2026 15:04,Tech Park,3.2,Clear,2,2,Motorbike,25
+D01424,5/7/2026 18:51,Airport Road,4,Rain,2,2,Scooter,34
+D01425,5/7/2026 19:17,Old City,2.9,Heavy rain,3,4,Motorbike,39
+D01426,5/7/2026 19:17,Old City,7.8,Clear,5,3,Motorbike,67
+D01427,5/7/2026 20:08,Old City,2.5,Rain,4,6,Scooter,32
+D01428,5/7/2026 20:32,Old City,3.4,Heavy rain,3,2,Scooter,34
+D01429,5/7/2026 21:45,Airport Road,2.8,Clear,3,5,Bicycle,32
+D01430,5/7/2026 21:49,Old City,2.5,Clear,3,2,Scooter,15
+D01431,5/8/2026 9:00,University,2.6,Cloudy,4,2,Scooter,16
+D01432,5/8/2026 11:54,Airport Road,4.1,Rain,1,5,Motorbike,29
+D01433,5/8/2026 12:28,Tech Park,3.4,Clear,3,4,Bicycle,25
+D01434,5/8/2026 12:42,Old City,2.3,Cloudy,4,2,Scooter,39
+D01435,5/8/2026 13:47,University,3.6,Clear,4,2,Motorbike,31
+D01436,5/8/2026 14:07,Old City,1.7,Heavy rain,3,1,Scooter,24
+D01437,5/8/2026 17:00,Tech Park,2.1,Rain,3,2,Scooter,26
+D01438,5/8/2026 18:49,Airport Road,1.4,Clear,4,1,Scooter,19
+D01439,5/8/2026 19:14,Old City,3,Rain,5,8,Bicycle,47
+D01440,5/8/2026 21:15,Riverside,2.7,Clear,2,3,Scooter,17
+D01441,5/8/2026 21:20,Riverside,2.9,Cloudy,4,2,Motorbike,24
+D01442,5/8/2026 21:55,Tech Park,1.4,Clear,4,2,Scooter,18
+D01443,5/9/2026 13:07,Old City,3.5,Cloudy,3,2,Scooter,39
+D01444,5/9/2026 13:13,Tech Park,2.5,Clear,4,4,Motorbike,27
+D01445,5/9/2026 13:49,Airport Road,8.4,Clear,3,3,Motorbike,40
+D01446,5/9/2026 13:54,Riverside,2.4,Cloudy,4,2,Motorbike,34
+D01447,5/9/2026 14:07,Airport Road,4,Clear,2,4,Scooter,25
+D01448,5/9/2026 18:18,University,1.9,Cloudy,3,4,Scooter,20
+D01449,5/9/2026 19:06,University,11.1,Rain,3,1,Motorbike,63
+D01450,5/9/2026 19:41,Old City,2.5,Cloudy,3,2,Bicycle,26
+D01451,5/9/2026 20:05,University,6.5,Clear,3,2,Motorbike,36
+D01452,5/9/2026 21:11,University,4.9,Clear,1,2,Motorbike,28
+D01453,5/9/2026 22:32,Tech Park,3.1,Clear,,1,Scooter,23
+D01454,5/10/2026 10:22,Old City,3.8,Cloudy,3,1,Scooter,32
+D01455,5/10/2026 10:50,Riverside,2.9,Heavy rain,3,2,Motorbike,23
+D01456,5/10/2026 13:27,Tech Park,3.2,Clear,5,1,Bicycle,33
+D01457,5/10/2026 13:55,Tech Park,1.8,Rain,3,2,Scooter,17
+D01458,5/10/2026 19:13,Tech Park,7,Cloudy,4,7,Scooter,59
+D01459,5/10/2026 19:56,Tech Park,6.7,Cloudy,5,1,Motorbike,53
+D01460,5/10/2026 20:16,Tech Park,2,Clear,2,4,Bicycle,33
+D01461,5/11/2026 10:05,University,2.4,Clear,3,2,Scooter,18
+D01462,5/11/2026 11:25,Tech Park,14,Rain,1,2,Scooter,57
+D01463,5/11/2026 11:47,Riverside,1.7,Clear,2,4,Scooter,25
+D01464,5/11/2026 12:11,Airport Road,4.3,Cloudy,3,3,Scooter,29
+D01465,5/11/2026 13:16,Old City,3.7,Rain,5,1,Scooter,35
+D01466,5/11/2026 15:48,Tech Park,1.9,Cloudy,2,3,Motorbike,28
+D01467,5/11/2026 20:04,Riverside,8.1,Cloudy,4,1,Motorbike,43
+D01468,5/11/2026 20:37,University,1.6,Cloudy,4,6,Motorbike,24
+D01469,5/11/2026 21:01,University,3.1,Rain,2,2,Motorbike,28
+D01470,5/11/2026 21:05,Tech Park,3.2,Cloudy,1,1,Scooter,22
+D01471,5/11/2026 21:08,Airport Road,6.1,Clear,3,6,Scooter,50
+D01472,5/11/2026 22:47,Old City,3.3,Cloudy,4,1,Scooter,23
+D01473,5/11/2026 22:50,Airport Road,3.3,Clear,2,4,Scooter,21
+D01474,5/12/2026 12:53,Riverside,6.2,,3,1,Scooter,36
+D01475,5/12/2026 16:26,Riverside,3.4,Clear,4,5,Bicycle,43
+D01476,5/12/2026 19:36,Riverside,3.2,Rain,4,3,Scooter,27
+D01477,5/12/2026 19:49,Airport Road,4,Clear,5,2,Scooter,34
+D01478,5/12/2026 21:32,Tech Park,3.8,,4,8,Scooter,38
+D01479,5/12/2026 21:58,Airport Road,1.4,Clear,2,1,Motorbike,28
+D01480,5/12/2026 22:40,Riverside,1.9,Clear,3,1,Motorbike,32
+D01481,5/13/2026 12:33,University,1.9,Clear,4,1,Scooter,18
+D01482,5/13/2026 12:56,Riverside,4.3,Clear,3,1,Scooter,19
+D01483,5/13/2026 18:06,Old City,3.1,Clear,5,1,Motorbike,40
+D01484,5/13/2026 18:06,Airport Road,12.1,Clear,,2,Motorbike,44
+D01485,5/13/2026 18:34,Airport Road,2.6,Clear,2,1,Scooter,18
+D01486,5/13/2026 20:55,Old City,3.1,Clear,3,2,Motorbike,27
+D01487,5/13/2026 21:15,Tech Park,3.7,Clear,2,5,Scooter,36
+D01488,5/13/2026 22:08,Tech Park,4.2,Clear,4,1,Motorbike,31
+D01489,5/13/2026 22:58,Riverside,4,Clear,1,1,Scooter,31
+D01490,5/14/2026 9:59,University,3.1,Clear,2,1,Bicycle,22
+D01491,5/14/2026 10:00,Old City,2.2,Clear,5,2,Bicycle,30
+D01492,5/14/2026 11:18,Old City,3.5,Cloudy,,1,Motorbike,36
+D01493,5/14/2026 12:24,Tech Park,2.6,Clear,4,1,Scooter,19
+D01494,5/14/2026 12:26,University,2.2,Rain,2,1,Motorbike,16
+D01495,5/14/2026 12:35,Tech Park,1.7,Clear,2,5,Scooter,24
+D01496,5/14/2026 12:44,University,3.9,Cloudy,3,3,Scooter,25
+D01497,5/14/2026 12:59,Old City,2.8,Clear,4,6,Scooter,18
+D01498,5/14/2026 14:15,Riverside,4.4,Cloudy,1,2,Scooter,26
+D01499,5/14/2026 19:09,Tech Park,3.6,Heavy rain,3,2,Motorbike,51
+D01500,5/14/2026 19:37,Old City,2.4,Cloudy,4,2,Motorbike,58
+D01501,5/14/2026 20:14,Tech Park,5.3,Cloudy,4,2,Scooter,33
+D01502,5/14/2026 20:37,Airport Road,4.1,Cloudy,4,8,Scooter,33
+D01503,5/14/2026 20:49,Riverside,2.6,Rain,3,1,Scooter,19
+D01504,5/14/2026 22:31,Old City,3.4,Heavy rain,4,2,Bicycle,52
+D01505,5/14/2026 22:44,University,1.1,Clear,1,5,Scooter,15
+D01506,5/14/2026 22:55,Tech Park,1.1,Clear,2,3,Scooter,18
+D01507,5/15/2026 9:54,Tech Park,2.8,Rain,3,5,Motorbike,34
+D01508,5/15/2026 10:08,Tech Park,4.2,Cloudy,4,1,Motorbike,26
+D01509,5/15/2026 12:22,Tech Park,2.9,Rain,3,2,Bicycle,32
+D01510,5/15/2026 14:12,Airport Road,2.9,Cloudy,2,3,Motorbike,29
+D01511,5/15/2026 16:43,Tech Park,1.8,Heavy rain,3,1,Motorbike,19
+D01512,5/15/2026 18:24,University,3.1,Cloudy,4,5,Motorbike,32
+D01513,5/15/2026 18:24,University,3.2,Rain,3,8,Scooter,41
+D01514,5/15/2026 19:34,Old City,5.1,Clear,5,1,Motorbike,35
+D01515,5/15/2026 21:13,Tech Park,3.8,Clear,4,3,Scooter,24
+D01516,5/15/2026 21:18,Old City,1.1,Cloudy,3,5,Scooter,17
+D01517,5/15/2026 23:02,University,1.6,Clear,2,2,Bicycle,25
+D01518,5/16/2026 8:04,Riverside,6.3,Clear,2,1,Motorbike,35
+D01519,5/16/2026 10:56,Riverside,2.3,Cloudy,1,8,Motorbike,25
+D01520,5/16/2026 10:56,University,4.3,Clear,4,4,Scooter,31
+D01521,5/16/2026 14:30,Tech Park,4.2,Clear,2,1,Scooter,32
+D01522,5/16/2026 17:49,Tech Park,7,Clear,2,1,Scooter,33
+D01523,5/16/2026 18:56,Old City,4.1,Rain,3,1,Scooter,43
+D01524,5/16/2026 19:10,University,1.4,Clear,4,4,Scooter,25
+D01525,5/16/2026 20:35,Airport Road,2.7,Clear,3,2,Scooter,25
+D01526,5/16/2026 22:24,Tech Park,3.8,Clear,3,2,Scooter,35
+D01527,5/17/2026 9:19,Riverside,6.1,Cloudy,3,7,Motorbike,41
+D01528,5/17/2026 12:52,University,3.4,Clear,3,5,Scooter,34
+D01529,5/17/2026 13:07,Riverside,6,Clear,3,7,Scooter,44
+D01530,5/17/2026 13:09,Airport Road,3.3,Cloudy,3,2,Motorbike,31
+D01531,5/17/2026 17:14,Airport Road,4,Clear,2,4,Scooter,31
+D01532,5/17/2026 20:10,Airport Road,3.1,,3,2,Scooter,21
+D01533,5/17/2026 21:08,Airport Road,1.6,Clear,2,2,Scooter,20
+D01534,5/18/2026 12:03,Riverside,2.5,Rain,3,1,Scooter,28
+D01535,5/18/2026 12:48,Tech Park,1.9,Heavy rain,2,3,Motorbike,27
+D01536,5/18/2026 13:00,University,3.3,Clear,3,4,Motorbike,29
+D01537,5/18/2026 13:58,Airport Road,2.2,Clear,3,2,Scooter,22
+D01538,5/18/2026 15:45,University,1.8,Rain,3,4,Motorbike,25
+D01539,5/18/2026 16:18,University,5.2,Cloudy,1,2,Motorbike,23
+D01540,5/18/2026 19:28,Tech Park,3.5,Heavy rain,5,2,Motorbike,19
+D01541,5/18/2026 20:13,Airport Road,5,Clear,1,1,Motorbike,25
+D01542,5/18/2026 21:39,Old City,2.2,Clear,5,3,Motorbike,20
+D01543,5/18/2026 22:25,Airport Road,6.7,Heavy rain,3,1,Scooter,44
+D01544,5/18/2026 22:39,Old City,1.1,Rain,4,2,Scooter,20
+D01545,5/18/2026 22:44,Tech Park,2.9,Clear,2,1,Bicycle,19
+D01546,5/18/2026 23:59,Tech Park,2.7,Clear,3,5,Scooter,25
+D01547,5/19/2026 8:37,Tech Park,3,Clear,2,2,Motorbike,20
+D01548,5/19/2026 12:16,Old City,1.7,Heavy rain,4,1,Scooter,28
+D01549,5/19/2026 12:23,Old City,6.3,Clear,4,3,Scooter,41
+D01550,5/19/2026 12:38,Airport Road,4.6,Cloudy,3,6,Motorbike,40
+D01551,5/19/2026 15:03,Riverside,3.9,Clear,1,4,Scooter,34
+D01552,5/19/2026 15:42,University,3.6,Clear,2,5,Scooter,29
+D01553,5/19/2026 15:49,Tech Park,1.7,,3,2,Scooter,16
+D01554,5/19/2026 20:06,Tech Park,2,Cloudy,3,4,Bicycle,18
+D01555,5/19/2026 20:59,Old City,1.9,Cloudy,3,2,Bicycle,19
+D01556,5/19/2026 23:36,University,3.7,Clear,1,2,Scooter,25
+D01557,5/20/2026 9:51,Riverside,3,,2,2,Scooter,28
+D01558,5/20/2026 10:33,University,5.8,Cloudy,3,2,Motorbike,31
+D01559,5/20/2026 11:18,Tech Park,7,Heavy rain,1,2,Scooter,37
+D01560,5/20/2026 11:33,Tech Park,3.7,Clear,1,1,Motorbike,21
+D01561,5/20/2026 11:42,Riverside,3.3,Heavy rain,,2,Bicycle,37
+D01562,5/20/2026 12:05,Airport Road,2.4,Cloudy,3,4,Scooter,21
+D01563,5/20/2026 13:27,Tech Park,6.2,Clear,4,1,Scooter,25
+D01564,5/20/2026 13:56,Tech Park,3.4,Cloudy,3,3,Bicycle,33
+D01565,5/20/2026 14:08,Riverside,4.2,Rain,2,3,Scooter,23
+D01566,5/20/2026 14:59,Old City,5.3,Rain,2,7,Motorbike,44
+D01567,5/20/2026 17:49,Airport Road,1.5,Rain,3,8,Scooter,28
+D01568,5/20/2026 19:07,Old City,2.1,Clear,5,2,Bicycle,45
+D01569,5/20/2026 21:20,Airport Road,1.7,Rain,2,5,Bicycle,26
+D01570,5/20/2026 21:24,University,3.5,Clear,2,1,Motorbike,28
+D01571,5/20/2026 23:42,Old City,6.3,Clear,3,2,Motorbike,46
+D01572,5/21/2026 10:43,Tech Park,1.5,Rain,5,1,Motorbike,21
+D01573,5/21/2026 12:33,Old City,2,Heavy rain,2,8,Scooter,22
+D01574,5/21/2026 19:30,Tech Park,1.8,Rain,4,5,Bicycle,27
+D01575,5/21/2026 20:14,University,3.8,Clear,3,1,Scooter,28
+D01576,5/21/2026 20:37,University,2.3,Rain,2,3,Scooter,20
+D01577,5/21/2026 21:02,Airport Road,1.5,Cloudy,2,2,Scooter,15
+D01578,5/21/2026 21:31,Riverside,3.6,Cloudy,4,3,Scooter,32
+D01579,5/21/2026 21:32,Airport Road,4,Rain,3,3,Scooter,33
+D01580,5/21/2026 21:50,University,7.2,Rain,4,4,Scooter,49
+D01581,5/21/2026 21:55,Airport Road,3.8,Heavy rain,3,8,Scooter,44
+D01582,5/22/2026 10:43,Riverside,3.9,Rain,3,2,Scooter,31
+D01583,5/22/2026 12:27,Riverside,2.4,Clear,4,3,Scooter,27
+D01584,5/22/2026 15:19,Tech Park,7.8,Clear,2,4,Scooter,37
+D01585,5/22/2026 16:31,Old City,8.6,Rain,4,2,Scooter,55
+D01586,5/22/2026 18:04,Riverside,0.9,Cloudy,3,2,Scooter,12
+D01587,5/22/2026 19:23,University,0.8,Heavy rain,5,2,Bicycle,17
+D01588,5/22/2026 21:27,Tech Park,3.6,,,1,Scooter,28
+D01589,5/23/2026 8:08,University,2.7,Rain,2,5,Motorbike,25
+D01590,5/23/2026 10:46,Riverside,4.3,Clear,3,2,Motorbike,40
+D01591,5/23/2026 12:22,Old City,4.9,Clear,2,4,Scooter,33
+D01592,5/23/2026 14:51,Tech Park,2.3,Clear,2,1,Scooter,21
+D01593,5/23/2026 15:50,Tech Park,1.5,Clear,1,4,Motorbike,15
+D01594,5/23/2026 17:04,Old City,3.4,Clear,5,2,Scooter,18
+D01595,5/23/2026 19:11,Airport Road,4.1,Rain,3,2,Scooter,29
+D01596,5/23/2026 20:58,Old City,3.6,Clear,4,4,Scooter,33
+D01597,5/23/2026 21:02,Tech Park,2.1,Clear,4,6,Motorbike,33
+D01598,5/23/2026 21:04,Tech Park,3.9,Clear,2,1,Motorbike,35
+D01599,5/23/2026 22:18,Tech Park,3.5,Cloudy,1,2,Scooter,19
+D01600,5/23/2026 22:49,Old City,3.2,Cloudy,1,2,Motorbike,32
+D01601,5/24/2026 10:22,Airport Road,2,Clear,4,5,Scooter,31
+D01602,5/24/2026 10:22,University,1.1,Rain,3,1,Motorbike,17
+D01603,5/24/2026 11:26,Tech Park,4.6,Clear,2,3,Scooter,23
+D01604,5/24/2026 15:51,Airport Road,5.2,Clear,1,3,Scooter,33
+D01605,5/24/2026 16:19,Tech Park,1.7,Cloudy,2,1,Motorbike,15
+D01606,5/24/2026 16:30,Riverside,2.5,Clear,2,2,Scooter,24
+D01607,5/24/2026 16:34,Old City,5.2,Clear,4,2,Scooter,40
+D01608,5/24/2026 18:23,Riverside,2.5,Cloudy,3,1,Scooter,22
+D01609,5/24/2026 19:04,Riverside,3.7,Clear,5,2,Scooter,39
+D01610,5/24/2026 21:03,University,3.7,Clear,4,4,Scooter,33
+D01611,5/24/2026 21:31,Old City,3.8,Heavy rain,4,2,Scooter,54
+D01612,5/25/2026 8:59,Tech Park,7.4,Rain,2,1,Motorbike,37
+D01613,5/25/2026 12:38,Old City,13.5,Clear,4,1,Scooter,84
+D01614,5/25/2026 12:55,University,1.7,Clear,3,2,Motorbike,21
+D01615,5/25/2026 12:58,University,4.2,Clear,3,1,Scooter,35
+D01616,5/25/2026 17:26,University,2.8,Cloudy,4,5,Scooter,26
+D01617,5/25/2026 18:25,University,1.8,Heavy rain,3,1,Scooter,24
+D01618,5/25/2026 19:24,Old City,0.7,Cloudy,5,4,Bicycle,28
+D01619,5/25/2026 20:08,Airport Road,2.6,Clear,3,2,Scooter,20
+D01620,5/25/2026 20:22,Old City,3.8,Clear,4,2,Motorbike,34
+D01621,5/25/2026 20:33,Tech Park,1.7,Clear,4,2,Scooter,24
+D01622,5/25/2026 20:54,Riverside,6.7,Clear,4,2,Motorbike,42
+D01623,5/25/2026 20:58,Riverside,3.6,Cloudy,3,1,Scooter,32
+D01624,5/25/2026 21:49,University,2.1,Clear,1,1,Motorbike,22
+D01625,5/26/2026 8:52,Tech Park,3.2,Cloudy,1,1,Motorbike,28
+D01626,5/26/2026 11:21,Old City,2,Clear,2,7,Motorbike,27
+D01627,5/26/2026 20:35,Tech Park,3.9,Heavy rain,5,2,Scooter,32
+D01628,5/26/2026 22:12,Airport Road,2.8,Clear,2,4,Scooter,28
+D01629,5/26/2026 22:32,Old City,2.5,Cloudy,3,2,Motorbike,29
+D01630,5/26/2026 22:36,Riverside,5.5,Clear,3,3,Motorbike,37
+D01631,5/26/2026 22:44,Tech Park,4.6,Heavy rain,1,3,Scooter,24
+D01632,5/27/2026 8:31,Old City,1.7,,3,2,Motorbike,28
+D01633,5/27/2026 9:18,Tech Park,1.6,Cloudy,3,1,Motorbike,18
+D01634,5/27/2026 12:12,Airport Road,2,Heavy rain,2,3,Bicycle,39
+D01635,5/27/2026 12:16,University,5.4,Clear,3,1,Scooter,24
+D01636,5/27/2026 12:30,Old City,2.3,Clear,4,3,Motorbike,23
+D01637,5/27/2026 16:29,Tech Park,6.7,Heavy rain,2,1,Scooter,34
+D01638,5/27/2026 19:07,Old City,1.8,Clear,5,2,Motorbike,26
+D01639,5/27/2026 19:10,Airport Road,6.7,Heavy rain,4,1,Motorbike,51
+D01640,5/27/2026 20:10,University,1.7,Clear,1,3,Bicycle,22
+D01641,5/27/2026 20:20,University,5.5,Clear,1,5,Scooter,32
+D01642,5/27/2026 20:35,Riverside,2.8,Cloudy,2,1,Bicycle,27
+D01643,5/27/2026 21:19,Old City,4.3,Rain,,4,Scooter,61
+D01644,5/27/2026 21:49,University,6.9,Clear,2,2,Motorbike,40
+D01645,5/28/2026 8:33,Airport Road,1.6,Heavy rain,1,2,Bicycle,55
+D01646,5/28/2026 9:41,Airport Road,10.6,Cloudy,5,5,Motorbike,60
+D01647,5/28/2026 11:32,Riverside,4.3,Clear,2,6,Scooter,37
+D01648,5/28/2026 15:01,Old City,2,Cloudy,3,1,Scooter,22
+D01649,5/28/2026 23:21,Old City,2.6,Cloudy,3,1,Bicycle,32
+D01650,5/29/2026 9:36,Old City,1.3,Clear,2,2,Bicycle,27
+D01651,5/29/2026 11:04,Tech Park,4.9,Cloudy,1,4,Motorbike,29
+D01652,5/29/2026 12:39,Riverside,5.1,Cloudy,3,1,Scooter,32
+D01653,5/29/2026 17:34,University,2.7,Rain,5,6,Motorbike,33
+D01654,5/29/2026 18:50,University,1.8,Clear,2,2,Motorbike,22
+D01655,5/29/2026 19:40,Airport Road,4.3,Clear,4,2,Scooter,35
+D01656,5/29/2026 20:02,Airport Road,2.3,Rain,3,7,Motorbike,30
+D01657,5/29/2026 20:21,Old City,4,Cloudy,3,3,Motorbike,35
+D01658,5/29/2026 20:22,Airport Road,2,Cloudy,3,2,Bicycle,20
+D01659,5/29/2026 20:24,University,2.5,Clear,3,5,Scooter,31
+D01660,5/29/2026 20:29,Old City,4.2,Cloudy,3,7,Scooter,43
+D01661,5/29/2026 21:25,University,1.1,Clear,1,1,Motorbike,20
+D01662,5/29/2026 21:46,Tech Park,1.8,Heavy rain,3,3,Motorbike,27
+D01663,5/29/2026 21:48,University,5.2,Clear,3,2,Motorbike,29
+D01664,5/29/2026 23:04,Tech Park,4.4,Clear,2,4,Motorbike,32
+D01665,5/30/2026 12:02,University,9.4,Rain,2,1,Scooter,43
+D01666,5/30/2026 12:15,Airport Road,4.1,Rain,,3,Scooter,31
+D01667,5/30/2026 12:45,University,3.3,Rain,1,2,Bicycle,24
+D01668,5/30/2026 13:06,Tech Park,7.1,Clear,2,8,Motorbike,33
+D01669,5/30/2026 13:15,Old City,8.7,Clear,3,3,Motorbike,64
+D01670,5/30/2026 13:52,Riverside,2.4,Cloudy,4,4,Scooter,33
+D01671,5/30/2026 14:32,University,2.8,Rain,2,4,Motorbike,19
+D01672,5/30/2026 16:11,University,2,Clear,2,2,Scooter,19
+D01673,5/30/2026 18:22,Tech Park,5.2,Clear,3,2,Motorbike,41
+D01674,5/30/2026 18:24,Tech Park,6,Rain,4,4,Scooter,43
+D01675,5/30/2026 19:53,University,7.1,Cloudy,4,3,Motorbike,44
+D01676,5/30/2026 20:11,University,3.1,Clear,2,1,Bicycle,33
+D01677,5/30/2026 20:33,Tech Park,2.5,Rain,3,1,Scooter,28
+D01678,5/30/2026 20:33,Airport Road,1.3,Clear,4,7,Scooter,33
+D01679,5/30/2026 20:40,Riverside,3.5,,2,1,Scooter,30
+D01680,5/30/2026 21:50,Old City,7.1,Cloudy,3,2,Motorbike,48
+D01681,5/31/2026 8:27,Airport Road,1.8,Cloudy,2,6,Motorbike,21
+D01682,5/31/2026 9:17,Tech Park,5.5,Rain,3,1,Scooter,34
+D01683,5/31/2026 9:29,Airport Road,4.1,Clear,,2,Motorbike,28
+D01684,5/31/2026 10:39,Tech Park,5.9,Rain,2,2,Scooter,36
+D01685,5/31/2026 11:35,Riverside,3.5,,2,1,Motorbike,37
+D01686,5/31/2026 12:12,University,8.4,Heavy rain,3,2,Scooter,55
+D01687,5/31/2026 13:49,Old City,3.2,Clear,3,2,Scooter,36
+D01688,5/31/2026 14:08,Tech Park,4.4,Clear,4,1,Scooter,30
+D01689,5/31/2026 16:02,Old City,1.9,Cloudy,2,6,Bicycle,24
+D01690,5/31/2026 19:51,Airport Road,2.2,Rain,3,4,Scooter,19
+D01691,5/31/2026 20:02,Riverside,6.1,Clear,4,1,Motorbike,38
+D01692,5/31/2026 20:29,Airport Road,2,Cloudy,2,1,Bicycle,27
+D01693,5/31/2026 20:59,Old City,2.1,Clear,3,3,Motorbike,38
+D01694,5/31/2026 22:30,University,5.5,Clear,3,4,Scooter,37
+D01695,5/31/2026 22:55,Old City,1.6,Clear,2,1,Motorbike,20
+D01696,6/1/2026 9:46,Airport Road,3.6,Clear,3,1,Scooter,20
+D01697,6/1/2026 10:18,Tech Park,2.6,Cloudy,4,3,Motorbike,26
+D01698,6/1/2026 11:30,University,1.5,Cloudy,2,3,Scooter,25
+D01699,6/1/2026 12:03,Tech Park,4.7,Clear,4,2,Scooter,34
+D01700,6/1/2026 12:08,Old City,2.5,Rain,3,7,Scooter,37
+D01701,6/1/2026 12:14,Airport Road,5.9,Clear,5,1,Scooter,34
+D01702,6/1/2026 14:48,University,7.4,Clear,1,3,Motorbike,34
+D01703,6/1/2026 19:08,Tech Park,4.2,Clear,4,1,Scooter,36
+D01704,6/1/2026 19:11,Airport Road,3.2,Clear,4,2,Scooter,25
+D01705,6/1/2026 20:14,Old City,4.6,Rain,3,1,Motorbike,25
+D01706,6/1/2026 20:26,Airport Road,5.9,Clear,3,1,Motorbike,34
+D01707,6/1/2026 22:07,Airport Road,2.7,Rain,3,3,Bicycle,31
+D01708,6/2/2026 9:24,Tech Park,1.1,Cloudy,2,1,Motorbike,22
+D01709,6/2/2026 11:58,Airport Road,4,Clear,3,2,Motorbike,27
+D01710,6/2/2026 12:47,University,5.1,Rain,3,2,Motorbike,25
+D01711,6/2/2026 12:58,University,4.4,Clear,3,2,Scooter,20
+D01712,6/2/2026 13:34,Tech Park,3.9,Cloudy,3,2,Scooter,28
+D01713,6/2/2026 13:40,Tech Park,1.2,Clear,2,1,Scooter,30
+D01714,6/2/2026 14:55,Riverside,4.4,Clear,2,3,Motorbike,21
+D01715,6/2/2026 16:11,Tech Park,9.3,Cloudy,1,5,Motorbike,35
+D01716,6/2/2026 16:25,Tech Park,1.8,Clear,2,6,Bicycle,22
+D01717,6/2/2026 18:30,University,7.2,Clear,3,1,Motorbike,38
+D01718,6/2/2026 19:00,Riverside,5.1,Cloudy,4,2,Motorbike,36
+D01719,6/2/2026 19:02,Riverside,2.9,Clear,3,2,Motorbike,28
+D01720,6/2/2026 19:08,Airport Road,4.5,Clear,5,1,Scooter,29
+D01721,6/2/2026 19:53,University,3.8,Clear,5,2,Scooter,30
+D01722,6/2/2026 21:21,University,6.4,Cloudy,1,6,Motorbike,28
+D01723,6/2/2026 21:25,Riverside,2.5,Cloudy,2,2,Bicycle,27
+D01724,6/3/2026 11:55,Old City,1.9,Clear,4,4,Motorbike,43
+D01725,6/3/2026 12:55,Old City,5.2,Cloudy,4,6,Scooter,48
+D01726,6/3/2026 13:28,Tech Park,6.9,Cloudy,2,1,Scooter,27
+D01727,6/3/2026 13:41,Airport Road,2,Heavy rain,2,1,Scooter,14
+D01728,6/3/2026 14:50,Airport Road,1.8,Clear,2,1,Motorbike,18
+D01729,6/3/2026 15:10,Riverside,3.6,Rain,1,1,Motorbike,27
+D01730,6/3/2026 20:28,Old City,3.3,Clear,2,2,Bicycle,40
+D01731,6/3/2026 21:51,Old City,2.9,Clear,4,1,Bicycle,34
+D01732,6/3/2026 22:04,Riverside,3.4,Clear,2,1,Motorbike,29
+D01733,6/4/2026 8:00,University,14,Rain,2,6,Scooter,69
+D01734,6/4/2026 11:50,Old City,3.2,Clear,2,6,Scooter,34
+D01735,6/4/2026 19:05,Riverside,1.4,,4,3,Bicycle,20
+D01736,6/4/2026 21:52,Airport Road,8.5,Clear,3,2,Motorbike,48
+D01737,6/4/2026 23:18,Tech Park,4.4,Clear,2,4,Motorbike,28
+D01738,6/5/2026 11:38,Tech Park,10.4,,2,6,Motorbike,55
+D01739,6/5/2026 13:22,University,2.9,Clear,4,1,Scooter,19
+D01740,6/5/2026 13:31,University,2.9,Cloudy,3,6,Scooter,27
+D01741,6/5/2026 14:13,University,1.9,Cloudy,2,6,Motorbike,30
+D01742,6/5/2026 14:49,Airport Road,7.3,,2,3,Scooter,36
+D01743,6/5/2026 15:37,University,2.6,Clear,2,1,Motorbike,25
+D01744,6/5/2026 16:06,Old City,6.2,Heavy rain,,1,Scooter,41
+D01745,6/5/2026 19:07,Tech Park,5.3,Clear,4,5,Motorbike,29
+D01746,6/5/2026 19:13,Old City,5.9,Clear,5,5,Scooter,56
+D01747,6/5/2026 20:00,Riverside,2.1,Clear,2,6,Scooter,36
+D01748,6/5/2026 22:02,Riverside,5.8,Clear,1,4,Motorbike,51
+D01749,6/5/2026 22:07,Riverside,1.5,Clear,2,1,Bicycle,20
+D01750,6/6/2026 11:39,Tech Park,4.9,Clear,2,1,Motorbike,28
+D01751,6/6/2026 13:44,University,4,Clear,4,1,Scooter,17
+D01752,6/6/2026 13:45,Tech Park,1.8,Clear,3,2,Bicycle,19
+D01753,6/6/2026 17:53,University,4.7,Clear,4,2,Motorbike,23
+D01754,6/6/2026 19:38,University,2.4,Heavy rain,4,1,Scooter,59
+D01755,6/6/2026 19:47,Airport Road,3.8,Rain,3,1,Scooter,38
+D01756,6/6/2026 20:07,Old City,2.7,Clear,4,5,Motorbike,23
+D01757,6/6/2026 20:23,Riverside,2.6,Cloudy,4,1,Scooter,21
+D01758,6/7/2026 8:24,Old City,2.8,Rain,3,7,Scooter,48
+D01759,6/7/2026 9:13,Tech Park,4.9,Clear,3,1,Motorbike,26
+D01760,6/7/2026 9:18,Tech Park,2.6,,3,6,Bicycle,28
+D01761,6/7/2026 12:45,Riverside,4.6,Rain,4,3,Scooter,32
+D01762,6/7/2026 13:40,Old City,3.7,Clear,4,4,Scooter,45
+D01763,6/7/2026 14:17,University,3.9,Clear,2,1,Scooter,21
+D01764,6/7/2026 14:29,Tech Park,5.4,Clear,3,3,Motorbike,38
+D01765,6/7/2026 14:59,Old City,6.1,Rain,1,1,Scooter,41
+D01766,6/7/2026 16:11,Tech Park,4.4,Clear,3,1,Scooter,25
+D01767,6/7/2026 19:01,University,2.8,Cloudy,4,2,Scooter,20
+D01768,6/7/2026 19:37,Airport Road,4.7,Clear,5,2,Motorbike,31
+D01769,6/7/2026 20:09,Tech Park,2.3,Cloudy,3,4,Motorbike,34
+D01770,6/7/2026 20:24,Airport Road,8,Clear,3,1,Scooter,35
+D01771,6/7/2026 22:45,University,8.9,Rain,1,1,Motorbike,32
+D01772,6/8/2026 8:39,University,3.9,Cloudy,2,3,Scooter,26
+D01773,6/8/2026 9:06,Airport Road,7,,4,1,Scooter,36
+D01774,6/8/2026 13:06,University,2.9,Clear,3,8,Bicycle,38
+D01775,6/8/2026 13:10,University,3.3,Clear,2,1,Scooter,28
+D01776,6/8/2026 13:21,Old City,4.7,Clear,3,2,Scooter,25
+D01777,6/8/2026 13:35,Airport Road,5.5,Clear,1,3,Scooter,34
+D01778,6/8/2026 13:42,University,4.6,Rain,2,1,Scooter,29
+D01779,6/8/2026 13:50,Tech Park,4.4,Heavy rain,3,2,Motorbike,36
+D01780,6/8/2026 13:56,Tech Park,1.2,Clear,2,1,Motorbike,20
+D01781,6/8/2026 14:49,Old City,3.3,Clear,4,1,Motorbike,46
+D01782,6/8/2026 18:48,Old City,6,Clear,3,6,Scooter,42
+D01783,6/8/2026 19:11,Tech Park,4.1,Rain,5,3,Scooter,41
+D01784,6/8/2026 19:57,Old City,14,Clear,5,3,Scooter,106
+D01785,6/8/2026 20:40,Old City,3.5,Cloudy,4,1,Scooter,40
+D01786,6/8/2026 20:50,Tech Park,2.3,Heavy rain,3,2,Scooter,9
+D01787,6/8/2026 21:51,Tech Park,3.3,Clear,3,1,Scooter,28
+D01788,6/8/2026 22:04,Tech Park,8.8,Clear,3,1,Scooter,50
+D01789,6/8/2026 22:32,University,1.3,Heavy rain,3,1,Motorbike,17
+D01790,6/8/2026 23:43,Airport Road,3.1,Clear,2,1,Motorbike,21
+D01791,6/9/2026 8:29,Old City,1.2,,4,1,Scooter,15
+D01792,6/9/2026 11:50,Tech Park,1.8,Heavy rain,2,1,Bicycle,24
+D01793,6/9/2026 12:53,Airport Road,4.5,Heavy rain,3,2,Scooter,30
+D01794,6/9/2026 16:27,University,2.5,Clear,1,3,Bicycle,27
+D01795,6/9/2026 18:56,Tech Park,9.9,Clear,3,4,Scooter,55
+D01796,6/9/2026 19:01,Tech Park,2.6,Clear,3,2,Motorbike,28
+D01797,6/9/2026 19:02,University,3.1,Clear,4,2,Motorbike,19
+D01798,6/9/2026 19:10,University,2.4,Heavy rain,3,2,Scooter,28
+D01799,6/9/2026 19:10,Tech Park,1.2,Clear,3,1,Scooter,25
+D01800,6/9/2026 19:56,Riverside,9.5,Clear,5,1,Scooter,62
+D01801,6/9/2026 22:03,Riverside,2.2,Clear,3,2,Scooter,18
+D01802,6/9/2026 23:28,Tech Park,2.2,Clear,1,6,Scooter,25
+D01803,6/10/2026 12:10,Tech Park,2.8,Clear,3,2,Scooter,30
+D01804,6/10/2026 12:29,Old City,2.2,Heavy rain,2,2,Motorbike,38
+D01805,6/10/2026 13:39,Airport Road,2.4,Rain,4,5,Bicycle,25
+D01806,6/10/2026 13:53,Old City,2.9,Cloudy,3,6,Bicycle,46
+D01807,6/10/2026 14:58,Tech Park,2.4,Cloudy,2,7,Motorbike,25
+D01808,6/10/2026 15:36,Riverside,3.7,,1,2,Motorbike,23
+D01809,6/10/2026 19:19,University,6.2,Cloudy,4,3,Scooter,34
+D01810,6/10/2026 19:35,Airport Road,1.9,Clear,4,2,Scooter,18
+D01811,6/10/2026 21:20,University,1.3,Clear,4,4,Bicycle,20
+D01812,6/11/2026 8:35,Riverside,3.5,Cloudy,2,1,Scooter,29
+D01813,6/11/2026 12:17,Tech Park,2.2,Heavy rain,3,1,Bicycle,23
+D01814,6/11/2026 12:24,Old City,12.4,Rain,3,5,Scooter,80
+D01815,6/11/2026 14:03,Riverside,6,Rain,1,8,Motorbike,39
+D01816,6/11/2026 15:22,Old City,3.3,Cloudy,3,2,Scooter,38
+D01817,6/11/2026 20:45,Airport Road,3,Clear,3,4,Scooter,24
+D01818,6/11/2026 21:29,Old City,2.2,Cloudy,4,5,Scooter,20
+D01819,6/12/2026 12:51,Airport Road,1.4,Clear,2,2,Motorbike,18
+D01820,6/12/2026 14:49,Riverside,2.9,Rain,2,4,Motorbike,29
+D01821,6/12/2026 17:57,Airport Road,0.6,Clear,3,7,Motorbike,23
+D01822,6/12/2026 20:14,Tech Park,3.4,Clear,3,3,Scooter,33
+D01823,6/12/2026 20:32,University,2.2,Clear,3,4,Bicycle,26
+D01824,6/12/2026 20:49,Old City,7.5,Cloudy,4,1,Scooter,53
+D01825,6/12/2026 22:56,Airport Road,2,Clear,2,4,Motorbike,26
+D01826,6/13/2026 14:40,Tech Park,2.5,Rain,1,2,Scooter,19
+D01827,6/13/2026 15:57,University,3.9,Heavy rain,1,3,Scooter,35
+D01828,6/13/2026 17:00,Airport Road,1.6,Rain,3,1,Scooter,15
+D01829,6/13/2026 17:43,Tech Park,1.8,Clear,2,6,Bicycle,28
+D01830,6/13/2026 18:30,Tech Park,3.2,Rain,3,6,Bicycle,39
+D01831,6/13/2026 19:14,Tech Park,3.5,Rain,4,3,Scooter,38
+D01832,6/13/2026 19:23,Old City,4.5,Heavy rain,5,2,Scooter,62
+D01833,6/13/2026 20:42,Riverside,3.1,Clear,,2,Bicycle,20
+D01834,6/13/2026 22:42,University,5.7,Cloudy,2,1,Scooter,29
+D01835,6/14/2026 11:22,University,2.1,Clear,3,2,Motorbike,23
+D01836,6/14/2026 13:50,Old City,1,Rain,4,2,Scooter,22
+D01837,6/14/2026 18:54,Airport Road,2.6,Heavy rain,3,3,Bicycle,27
+D01838,6/14/2026 19:17,University,2.1,Cloudy,3,1,Scooter,21
+D01839,6/14/2026 19:21,Airport Road,5.6,Rain,3,1,Motorbike,46
+D01840,6/14/2026 19:23,Riverside,4.5,Rain,,2,Scooter,49
+D01841,6/14/2026 19:31,University,7,Rain,5,2,Scooter,55
+D01842,6/14/2026 20:36,Airport Road,8.2,Rain,3,1,Motorbike,40
+D01843,6/15/2026 11:14,University,1.8,Clear,1,3,Scooter,17
+D01844,6/15/2026 11:16,Riverside,5.3,Heavy rain,2,4,Scooter,68
+D01845,6/15/2026 11:22,University,6.1,Clear,1,1,Motorbike,24
+D01846,6/15/2026 11:38,University,2.1,,3,1,Scooter,27
+D01847,6/15/2026 12:22,University,3.7,Cloudy,4,1,Scooter,27
+D01848,6/15/2026 12:47,University,5.7,Clear,3,4,Scooter,38
+D01849,6/15/2026 13:14,Tech Park,4.1,Clear,3,3,Scooter,32
+D01850,6/15/2026 14:16,Riverside,4.3,Clear,3,7,Motorbike,36
+D01851,6/15/2026 16:54,Airport Road,2.6,Clear,2,1,Scooter,19
+D01852,6/15/2026 17:38,Airport Road,3.6,Clear,3,1,Scooter,21
+D01853,6/15/2026 18:23,Riverside,3.2,Cloudy,3,1,Scooter,29
+D01854,6/15/2026 20:17,Old City,2.2,Cloudy,3,2,Scooter,30
+D01855,6/15/2026 21:45,Riverside,5.7,Rain,3,2,Motorbike,43
+D01856,6/15/2026 21:47,Old City,2.7,Heavy rain,4,6,Scooter,49
+D01857,6/16/2026 13:05,Old City,5.9,Cloudy,3,2,Motorbike,49
+D01858,6/16/2026 13:54,University,5.8,Clear,4,1,Motorbike,33
+D01859,6/16/2026 15:17,Riverside,1.9,Clear,2,7,Motorbike,21
+D01860,6/16/2026 16:11,University,2.6,Cloudy,3,2,Scooter,19
+D01861,6/16/2026 16:49,Tech Park,5,Clear,2,3,Motorbike,32
+D01862,6/16/2026 18:56,Airport Road,2.4,Rain,4,3,Scooter,26
+D01863,6/16/2026 19:13,Old City,2.1,Clear,5,1,Motorbike,20
+D01864,6/16/2026 19:20,Tech Park,2.3,Clear,5,1,Scooter,21
+D01865,6/16/2026 19:46,Airport Road,1.1,Clear,4,3,Motorbike,23
+D01866,6/16/2026 19:51,University,3.9,Clear,3,5,Motorbike,29
+D01867,6/16/2026 20:14,Old City,4.9,Clear,4,3,Motorbike,42
+D01868,6/16/2026 20:34,Old City,3.2,Heavy rain,4,2,Motorbike,27
+D01869,6/16/2026 21:56,Old City,4.4,Clear,3,5,Motorbike,37
+D01870,6/16/2026 22:56,Airport Road,2.5,Cloudy,1,3,Motorbike,21
+D01871,6/17/2026 9:01,University,2.4,Clear,,2,Motorbike,25
+D01872,6/17/2026 9:36,Airport Road,3.6,Clear,3,4,Motorbike,32
+D01873,6/17/2026 11:05,Airport Road,1.5,Cloudy,1,3,Bicycle,12
+D01874,6/17/2026 13:29,Riverside,1.1,Clear,3,1,Scooter,9
+D01875,6/17/2026 14:21,University,3.3,Heavy rain,2,2,Motorbike,22
+D01876,6/17/2026 14:48,Old City,2.5,Clear,4,1,Motorbike,31
+D01877,6/17/2026 18:55,Airport Road,3,Clear,5,4,Motorbike,29
+D01878,6/17/2026 20:38,Old City,2.5,Clear,4,4,Scooter,69
+D01879,6/17/2026 20:40,Riverside,4.7,Clear,3,6,Motorbike,34
+D01880,6/17/2026 20:41,Old City,2.1,Clear,4,4,Bicycle,17
+D01881,6/17/2026 21:10,University,2.1,Clear,3,2,Scooter,20
+D01882,6/17/2026 22:07,Old City,5.5,Clear,3,3,Scooter,32
+D01883,6/17/2026 23:05,University,4.3,Clear,3,2,Scooter,29
+D01884,6/18/2026 9:51,Tech Park,4,Clear,3,4,Scooter,23
+D01885,6/18/2026 11:07,University,13.9,Clear,2,1,Scooter,48
+D01886,6/18/2026 13:16,Airport Road,1.8,Rain,5,4,Scooter,33
+D01887,6/18/2026 13:17,University,4.2,Cloudy,2,7,Scooter,41
+D01888,6/18/2026 14:30,Old City,5.7,Heavy rain,2,2,Scooter,43
+D01889,6/18/2026 18:15,University,4.5,Clear,3,4,Scooter,26
+D01890,6/18/2026 19:15,Tech Park,2.4,Clear,5,5,Bicycle,34
+D01891,6/18/2026 21:10,Tech Park,3.1,Clear,1,2,Bicycle,26
+D01892,6/19/2026 9:38,Airport Road,3.2,Clear,4,1,Motorbike,19
+D01893,6/19/2026 10:06,Tech Park,3,Cloudy,4,4,Scooter,36
+D01894,6/19/2026 11:39,University,5.5,Clear,2,4,Motorbike,33
+D01895,6/19/2026 12:51,Tech Park,1.7,Cloudy,4,1,Motorbike,10
+D01896,6/19/2026 13:39,Airport Road,3.2,Rain,4,2,Scooter,26
+D01897,6/19/2026 13:47,Riverside,3.9,Cloudy,4,3,Scooter,34
+D01898,6/19/2026 14:13,University,4.8,Clear,1,4,Scooter,37
+D01899,6/19/2026 16:00,Old City,4.3,Cloudy,2,2,Motorbike,46
+D01900,6/19/2026 16:24,Tech Park,1.2,Cloudy,2,1,Scooter,21
+D01901,6/19/2026 18:45,Tech Park,2.1,,3,2,Motorbike,22
+D01902,6/19/2026 19:29,University,2.5,Rain,3,2,Motorbike,34
+D01903,6/19/2026 19:34,Airport Road,2.9,,5,1,Motorbike,22
+D01904,6/19/2026 21:23,Old City,4.2,Cloudy,4,1,Motorbike,25
+D01905,6/19/2026 21:41,Tech Park,4.5,,3,2,Scooter,34
+D01906,6/19/2026 22:06,Airport Road,1.9,Cloudy,2,5,Motorbike,25
+D01907,6/20/2026 12:22,Riverside,2,Clear,3,2,Scooter,29
+D01908,6/20/2026 12:46,Airport Road,1.2,Clear,3,2,Scooter,19
+D01909,6/20/2026 12:47,Tech Park,1.7,Rain,3,1,Scooter,19
+D01910,6/20/2026 13:20,Airport Road,1.8,Cloudy,3,1,Bicycle,19
+D01911,6/20/2026 14:46,Tech Park,2.5,Clear,2,1,Bicycle,22
+D01912,6/20/2026 16:21,Riverside,7.1,Clear,2,3,Motorbike,42
+D01913,6/20/2026 17:51,Old City,6.1,Clear,,2,Scooter,44
+D01914,6/20/2026 20:03,Airport Road,2.1,Rain,2,4,Bicycle,35
+D01915,6/20/2026 20:32,Airport Road,1.8,Clear,,4,Motorbike,39
+D01916,6/20/2026 20:48,Old City,5.3,Clear,2,1,Scooter,46
+D01917,6/21/2026 11:50,Tech Park,3.4,Clear,2,7,Scooter,31
+D01918,6/21/2026 12:40,Riverside,1.9,,3,2,Motorbike,25
+D01919,6/21/2026 12:47,Airport Road,1.8,Clear,1,4,Bicycle,23
+D01920,6/21/2026 13:10,Riverside,3.6,Cloudy,2,2,Scooter,29
+D01921,6/21/2026 14:29,Tech Park,5,Clear,2,3,Scooter,33
+D01922,6/21/2026 16:54,Riverside,1.7,Cloudy,2,1,Motorbike,24
+D01923,6/21/2026 17:51,Airport Road,3.7,Rain,3,2,Scooter,26
+D01924,6/21/2026 20:11,Old City,1.9,Clear,2,1,Motorbike,24
+D01925,6/21/2026 22:43,Tech Park,3.5,Heavy rain,1,1,Scooter,64
+D01926,6/22/2026 12:00,Tech Park,6.1,Clear,4,7,Scooter,47
+D01927,6/22/2026 12:25,Riverside,1.3,Cloudy,1,3,Scooter,19
+D01928,6/22/2026 12:39,University,7.1,Rain,2,1,Scooter,37
+D01929,6/22/2026 13:17,Old City,3,Cloudy,2,4,Scooter,35
+D01930,6/22/2026 13:28,Riverside,4.1,Rain,3,1,Scooter,36
+D01931,6/22/2026 19:13,Old City,6,Cloudy,5,1,Scooter,52
+D01932,6/22/2026 19:18,Tech Park,2.6,Clear,5,2,Motorbike,28
+D01933,6/22/2026 20:01,Old City,4.4,Clear,2,1,Scooter,24
+D01934,6/22/2026 20:10,Airport Road,4.7,Clear,3,1,Scooter,26
+D01935,6/22/2026 20:24,Tech Park,8.4,Cloudy,5,3,Motorbike,59
+D01936,6/22/2026 20:52,Airport Road,6.7,Cloudy,3,8,Scooter,40
+D01937,6/22/2026 22:28,University,5.7,Rain,2,7,Scooter,42
+D01938,6/22/2026 22:42,Riverside,3.5,Clear,3,2,Scooter,28
+D01939,6/22/2026 22:43,Airport Road,2.5,Rain,,2,Scooter,23
+D01940,6/23/2026 17:13,University,1,Cloudy,3,1,Bicycle,19
+D01941,6/23/2026 18:03,University,6.8,Clear,3,1,Motorbike,32
+D01942,6/23/2026 20:05,Riverside,2.4,Clear,2,1,Bicycle,16
+D01943,6/23/2026 21:44,University,4.9,Clear,3,4,Scooter,27
+D01944,6/23/2026 21:48,Tech Park,9.1,Rain,2,2,Motorbike,50
+D01945,6/24/2026 11:20,Airport Road,2.1,Clear,2,1,Scooter,16
+D01946,6/24/2026 12:05,Tech Park,0.6,Rain,3,2,Scooter,9
+D01947,6/24/2026 12:56,Riverside,2.5,Clear,2,1,Motorbike,21
+D01948,6/24/2026 13:25,University,4.1,Clear,2,1,Scooter,27
+D01949,6/24/2026 14:42,Riverside,1.9,Cloudy,2,1,Motorbike,19
+D01950,6/24/2026 15:27,Old City,4.2,Clear,2,1,Scooter,39
+D01951,6/24/2026 19:43,Old City,4.1,Clear,4,2,Scooter,34
+D01952,6/24/2026 20:52,Riverside,3.9,Clear,3,2,Scooter,29
+D01953,6/24/2026 21:32,Riverside,6.6,Clear,3,2,Scooter,35
+D01954,6/24/2026 22:22,Old City,3,Cloudy,3,2,Motorbike,16
+D01955,6/24/2026 22:33,University,3.5,Rain,1,4,Motorbike,26
+D01956,6/25/2026 13:20,Old City,4.9,Clear,3,2,Motorbike,28
+D01957,6/25/2026 13:37,University,2.7,Heavy rain,2,3,Bicycle,52
+D01958,6/25/2026 13:59,Old City,1.6,Clear,3,2,Bicycle,23
+D01959,6/25/2026 19:00,Airport Road,6.2,Clear,5,1,Scooter,39
+D01960,6/25/2026 19:54,Old City,3.6,Clear,4,2,Scooter,18
+D01961,6/25/2026 20:02,Old City,1.5,Cloudy,4,3,Scooter,32
+D01962,6/25/2026 20:30,Tech Park,5.3,Cloudy,2,3,Motorbike,35
+D01963,6/25/2026 21:41,Tech Park,3.2,Clear,3,1,Motorbike,30
+D01964,6/26/2026 9:57,University,1.1,Cloudy,4,1,Bicycle,14
+D01965,6/26/2026 11:02,Airport Road,4.4,Clear,1,2,Scooter,26
+D01966,6/26/2026 12:40,Airport Road,3.4,Cloudy,3,4,Scooter,33
+D01967,6/26/2026 13:07,University,6.7,Rain,2,5,Scooter,35
+D01968,6/26/2026 13:50,Airport Road,4.1,Clear,,2,Scooter,30
+D01969,6/26/2026 14:31,Riverside,4.2,Clear,2,2,Motorbike,24
+D01970,6/26/2026 14:39,Airport Road,2.5,Clear,1,4,Bicycle,21
+D01971,6/26/2026 18:52,Tech Park,2.1,Cloudy,3,3,Motorbike,19
+D01972,6/26/2026 19:14,Old City,5.7,Rain,5,3,Motorbike,62
+D01973,6/26/2026 19:50,Old City,11.9,Clear,4,2,Motorbike,81
+D01974,6/26/2026 20:21,Airport Road,2.3,Cloudy,3,5,Motorbike,26
+D01975,6/26/2026 21:34,University,2.1,Cloudy,3,2,Motorbike,16
+D01976,6/27/2026 8:43,Tech Park,2.9,Clear,2,7,Bicycle,31
+D01977,6/27/2026 8:57,Airport Road,2.2,Rain,,1,Scooter,17
+D01978,6/27/2026 12:06,Tech Park,3.2,Cloudy,3,2,Motorbike,34
+D01979,6/27/2026 14:46,University,1.3,Clear,3,4,Scooter,24
+D01980,6/27/2026 16:28,Riverside,1.9,Heavy rain,2,2,Motorbike,19
+D01981,6/27/2026 16:39,Airport Road,3.5,Clear,2,2,Scooter,22
+D01982,6/27/2026 18:14,Airport Road,1.8,Cloudy,4,1,Motorbike,18
+D01983,6/27/2026 18:58,Airport Road,0.8,Rain,2,1,Scooter,15
+D01984,6/27/2026 19:18,Riverside,2.7,Cloudy,3,5,Scooter,33
+D01985,6/27/2026 20:09,Old City,3.2,Cloudy,3,1,Bicycle,38
+D01986,6/27/2026 21:03,Riverside,12.8,Rain,3,4,Scooter,76
+D01987,6/27/2026 21:32,Old City,9,Cloudy,3,3,Scooter,70
+D01988,6/27/2026 21:53,University,2.8,Clear,2,4,Motorbike,31
+D01989,6/28/2026 11:33,Airport Road,2.4,Clear,1,2,Bicycle,20
+D01990,6/28/2026 13:42,Tech Park,3.3,Clear,3,5,Bicycle,40
+D01991,6/28/2026 14:15,Tech Park,4.8,Cloudy,1,2,Motorbike,28
+D01992,6/28/2026 14:29,Old City,2.5,Rain,3,2,Motorbike,16
+D01993,6/28/2026 14:33,Tech Park,1,Clear,2,1,Motorbike,14
+D01994,6/28/2026 14:49,University,4,Clear,3,2,Scooter,33
+D01995,6/28/2026 17:15,Airport Road,4.3,Clear,2,4,Scooter,33
+D01996,6/28/2026 19:13,University,2.5,Cloudy,3,3,Bicycle,39
+D01997,6/28/2026 20:14,University,2.3,Rain,3,3,Scooter,31
+D01998,6/28/2026 21:18,Airport Road,1.6,Clear,3,1,Scooter,25
+D01999,6/28/2026 21:48,Airport Road,5.6,Cloudy,2,3,Scooter,34
+D02000,6/28/2026 22:48,University,3.2,Cloudy,3,2,Motorbike,25
